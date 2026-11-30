@@ -1072,3 +1072,5 @@
 {"ts": "2026-11-29T07:51:52.078007+00:00", "source": "tungsten_news", "status": "ok", "rows": 3, "error": ""}
 {"ts": "2026-11-29T20:48:15.509249+00:00", "source": "asx_announcements", "status": "ok", "rows": 20, "error": ""}
 {"ts": "2026-11-29T20:48:25.608165+00:00", "source": "tungsten_news", "status": "ok", "rows": 3, "error": ""}
+{"ts": "2026-11-30T08:53:45.157377+00:00", "source": "asx_announcements", "status": "ok", "rows": 20, "error": ""}
+{"ts": "2026-11-30T08:53:55.336203+00:00", "source": "tungsten_news", "status": "ok", "rows": 3, "error": ""}
