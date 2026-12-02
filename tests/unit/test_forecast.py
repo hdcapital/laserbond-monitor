@@ -119,3 +119,41 @@ def test_ungrounded_disclosure_figures_are_dropped():
     assert cleaned["guidance"][0]["low_aud"] == 19000000
     assert cleaned["guidance"][0]["high_aud"] is None
     assert len(cleaned["reported"]) == 1 and len(dropped) == 2
+
+
+def test_census_parser_takes_the_total_row_only():
+    from lbl_tracker.ingest import census_trade as ct
+    payload = [["CTY_CODE", "CTY_NAME", "GEN_VAL_MO", "GEN_QY1_MO", "UNIT_QY1", "time"],
+               ["-", "TOTAL FOR ALL COUNTRIES", "3000", "30", "KG", "2026-01"],
+               ["5700", "CHINA", "2000", "20", "KG", "2026-01"],
+               ["0003", "EUROPEAN UNION", "1000", "10", "KG", "2026-01"]]
+    out = ct.parse(payload, None)
+    assert out["value"].tolist() == [3000] and out["quantity"].tolist() == [30]
+    assert ct.parse(payload, "5700")["value"].tolist() == [2000]
+    with pytest.raises(ct.CensusError):
+        ct.parse(payload[:1] + payload[2:], None)      # no total row: never sum
+    with pytest.raises(ct.CensusError):
+        ct.parse({"error": "x"}, None)
+
+
+def test_brief_helpers_speak_plainly():
+    from lbl_tracker import email_brief as eb
+    assert eb._result_month("1H27") == "late Feb 2027"
+    assert eb._result_month("2H27") == "late Aug 2027"
+    assert eb._half_words("1H27") == "six months to Dec 2026"
+    assert eb._fy("2H27") == "2H FY27"
+    assert eb._pct_change(19.5, 23.0) == pytest.approx(-15.2, abs=0.1)
+    assert eb._pct_change(1.0, None) is None and eb._pct_change(1.0, 0) is None
+    assert eb._m(1270930) == "1.3" and eb._m(None) == "—"
+
+
+def test_forecast_snapshot_lookup_needs_an_older_entry(tmp_path, monkeypatch):
+    import json
+    snaps = tmp_path / "h.json"
+    snaps.write_text(json.dumps([
+        {"date": "2026-11-01", "fiscal_half": "1H27", "group_rev": 23e6, "pbt": 3e6, "npat": 2e6},
+        {"date": "2026-12-01", "fiscal_half": "1H27", "group_rev": 19.5e6, "pbt": 1.3e6, "npat": 1e6}]))
+    monkeypatch.setattr(fc, "SNAPSHOTS", snaps)
+    assert fc.previous_snapshot("1H27", "2026-12-03")["date"] == "2026-11-01"
+    assert fc.previous_snapshot("1H27", "2026-11-05") is None
+    assert fc.previous_snapshot("2H27", "2026-12-03") is None

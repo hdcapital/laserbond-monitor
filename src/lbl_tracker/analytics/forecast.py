@@ -415,9 +415,23 @@ def simulate_half(frame: pd.DataFrame, comp: pd.Series, bt: pd.DataFrame, t: int
     tax = float(cfg("forecast", "tax_rate", default=0.30))
     npat = (pbt - assoc) * (1 - tax) + assoc
 
+    # Plain sensitivities for the brief: what moves profit, and by how much.
+    gm_mix = float(np.median(gross / total))
+    sensitivities = {
+        "products_margin_5pts_pbt": round(float(np.median(products)) * 0.05),
+        "revenue_1m_pbt": round(1e6 * (gm_mix - 0.5 * float(opex_hist.mean()) / rev_ref)),
+    }
+    same_half_last_year = frame.iloc[t - 2]
+    pcp = {k: (None if pd.isna(same_half_last_year.get(k)) else float(same_half_last_year[k]))
+           for k in ("group_rev", "services_rev", "products_rev", "technology_rev",
+                     "ebitda", "pbt", "npat")}
+    pcp["fiscal_half"] = same_half_last_year["fiscal_half"]
+
     return {
         "fiscal_half": label,
         "half_end": frame["half_end"].iloc[t].date().isoformat(),
+        "sensitivities": sensitivities,
+        "same_half_last_year": pcp,
         "services_method": s_how,
         "services_point": round(s_point), "products_point": round(p_point),
         "composite_z": None if pd.isna(comp.iloc[t]) else round(float(comp.iloc[t]), 2),
@@ -484,7 +498,39 @@ def run(write: bool = True) -> dict:
     if write:
         OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
         OUT_JSON.write_text(json.dumps(result, indent=1, default=str))
+        record_snapshot(result)
     return result
+
+
+SNAPSHOTS = REPO_ROOT / "docs" / "data" / "forecast_history.json"
+
+
+def record_snapshot(result: dict) -> None:
+    """Keep one line per day the medians change, so the brief can say what
+    moved since the last one. Appends only; never rewrites earlier days."""
+    today = result["generated_at"][:10]
+    rows = json.loads(SNAPSHOTS.read_text()) if SNAPSHOTS.exists() else []
+    for f in result["forecasts"]:
+        snap = {"date": today, "fiscal_half": f["fiscal_half"],
+                "guided": bool(f.get("guidance")),
+                **{k: f["forecast"][k]["p50"] for k in ("group_rev", "pbt", "npat")}}
+        prior = [r for r in rows if r["fiscal_half"] == f["fiscal_half"]]
+        if prior and prior[-1]["date"] == today:
+            rows[rows.index(prior[-1])] = snap
+        elif not prior or any(abs(prior[-1][k] - snap[k]) > 20000
+                              for k in ("group_rev", "pbt", "npat")):
+            rows.append(snap)
+    SNAPSHOTS.write_text(json.dumps(rows, indent=1))
+
+
+def previous_snapshot(fiscal_half: str, before: str, min_days: int = 20) -> dict | None:
+    """Latest stored forecast for `fiscal_half` at least `min_days` older than `before`."""
+    if not SNAPSHOTS.exists():
+        return None
+    cutoff = pd.Timestamp(before) - pd.Timedelta(days=min_days)
+    rows = [r for r in json.loads(SNAPSHOTS.read_text())
+            if r["fiscal_half"] == fiscal_half and pd.Timestamp(r["date"]) <= cutoff]
+    return rows[-1] if rows else None
 
 
 def guidance_record(halves: pd.DataFrame) -> list[dict]:

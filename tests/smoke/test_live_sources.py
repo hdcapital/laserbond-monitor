@@ -189,3 +189,23 @@ def test_oem_orders_discovery():
     assert all(d["url"].endswith(".pdf") for d in fls)
     weir = weir_documents()
     assert len(weir) > 5, "Weir sitemap results articles missing - drift?"
+
+
+def test_census_trade():
+    import os
+    if not os.environ.get("CENSUS_API_KEY", "").strip():
+        pytest.skip("CENSUS_API_KEY not set")
+    from lbl_tracker.ingest import census_trade
+    df = census_trade.fetch()
+    print("census errors:", census_trade.fetch.errors)
+    assert not census_trade.fetch.errors, census_trade.fetch.errors
+    assert_obs_schema(df)
+    assert "key=" not in " ".join(df["source_url"].unique())
+    for sid, lo, hi in [("census.tungsten_carbide.unit_value_usd", 5, 2000),
+                        ("census.tungsten_powder.unit_value_usd", 5, 2000)]:
+        assert_fresh(df, sid, 150)
+        sel = df[df["series_id"] == sid].sort_values("date")
+        print(sid, len(sel), sel.tail(6)[["date", "value"]].to_string())
+        assert len(sel) > 100, "history too shallow"
+        assert sel["value"].between(lo, hi).all(), f"{sid} outside US$/kg sanity band"
+    assert_fresh(df, "census.pump_parts_from_australia.value_usd", 150)
