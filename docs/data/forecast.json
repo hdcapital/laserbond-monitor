@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 22:46 UTC",
+ "generated_at": "2026-12-02 23:05 UTC",
  "history": [
   {
    "fiscal_half": "1H16",
@@ -699,6 +699,20 @@
   {
    "fiscal_half": "1H27",
    "half_end": "2026-12-31",
+   "sensitivities": {
+    "products_margin_5pts_pbt": 397874,
+    "revenue_1m_pbt": 333922
+   },
+   "same_half_last_year": {
+    "group_rev": 23008876.0,
+    "services_rev": 14264157.0,
+    "products_rev": 8440689.0,
+    "technology_rev": 304030.0,
+    "ebitda": 5188396.0,
+    "pbt": 3273153.0,
+    "npat": 2215947.0,
+    "fiscal_half": "1H26"
+   },
    "services_method": "indicator model",
    "services_point": 13614562,
    "products_point": 9018409,
@@ -804,6 +818,20 @@
   {
    "fiscal_half": "2H27",
    "half_end": "2027-06-30",
+   "sensitivities": {
+    "products_margin_5pts_pbt": 410141,
+    "revenue_1m_pbt": 352794
+   },
+   "same_half_last_year": {
+    "group_rev": 25161094.0,
+    "services_rev": 13048567.0,
+    "products_rev": 9018409.0,
+    "technology_rev": 3094118.0,
+    "ebitda": 5170611.0,
+    "pbt": 3191268.0,
+    "npat": 2692874.0,
+    "fiscal_half": "2H26"
+   },
    "services_method": "indicator model",
    "services_point": 11946549,
    "products_point": 7957473,

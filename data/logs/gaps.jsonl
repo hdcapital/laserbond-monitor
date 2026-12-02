@@ -283,3 +283,14 @@
 {"ts": "2026-12-02T22:46:18.871616+00:00", "source": "lbl_disclosures", "series_id": "2924-03123430-2A1690671", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
 {"ts": "2026-12-02T22:46:19.215693+00:00", "source": "lbl_disclosures", "series_id": "2924-03123422-2A1690661", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
 {"ts": "2026-12-02T22:46:20.771423+00:00", "source": "lbl_disclosures", "series_id": "2924-03123383-2A1690639", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T23:04:19.754083+00:00", "source": "pilbara_ports", "series_id": "*", "detail": "ingest failed: pilbara_ports: 93 articles parsed but no tonnage figures found; run probe"}
+{"ts": "2026-12-02T23:05:15.713746+00:00", "source": "cat_edgar", "series_id": "cat.resource_industries_yoy_pct", "detail": "3 month(s) inside the published history still unparsed: ['2019-09', '2019-10', '2019-11']"}
+{"ts": "2026-12-02T23:05:38.655374+00:00", "source": "lbl_disclosures", "series_id": "2924-03167587-2A1713318", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T23:05:38.856887+00:00", "source": "lbl_disclosures", "series_id": "2924-03152519-2A1705912", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T23:05:39.170930+00:00", "source": "lbl_disclosures", "series_id": "2924-03152438-2A1705871", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T23:05:39.425507+00:00", "source": "lbl_disclosures", "series_id": "2924-03151433-2A1705449", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T23:05:39.996895+00:00", "source": "lbl_disclosures", "series_id": "2924-03148730-2A1704217", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T23:05:40.807752+00:00", "source": "lbl_disclosures", "series_id": "2924-03123571-2A1690739", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T23:05:41.708293+00:00", "source": "lbl_disclosures", "series_id": "2924-03123430-2A1690671", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T23:05:42.009176+00:00", "source": "lbl_disclosures", "series_id": "2924-03123422-2A1690661", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T23:05:43.276049+00:00", "source": "lbl_disclosures", "series_id": "2924-03123383-2A1690639", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}

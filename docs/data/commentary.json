@@ -6,16 +6,16 @@
   "facts_hash": "6344519d8cd7d716"
  },
  "products": {
-  "text": "This composite tracks Products Pulse using weighted z-scores of the listed inputs against their own trailing five-year norms, scaled from -100 to +100; its latest reading of +43.0 is above that norm. It has risen from +37.0 one month ago and +29.4 three months ago, led by US new orders, iron & steel mills (+25.0 contribution), while inverted AUD/USD is the largest negative contributor (-3.7); both Baker Hughes rig-count inputs are blocked, so their values are last retrieved rather than current.",
+  "text": "This composite tracks product-market conditions using weighted z-scores of its inputs against their own trailing five-year norms, scaled from -100 to +100. It reads 42.1 at 30 November 2026, above its five-year norm, with 80% of input weight available. The score has risen from 35.5 a month ago and 10.7 six months ago, led by US iron and steel mill new orders (+25.0) and international rig counts (+18.1), while inverted AUD/USD is the largest negative contributor (-3.7).",
   "model": "gpt-5.6-terra",
-  "generated_at": "2026-12-02 22:46 UTC",
-  "facts_hash": "727f09cfcbcbdd95"
+  "generated_at": "2026-12-02 23:05 UTC",
+  "facts_hash": "2e1ceb8945c82851"
  },
  "margin": {
-  "text": "Margin Pulse tracks weighted z-scores of labour tightness and AUD/USD against their own trailing five-year norms, scaled from -100 to +100. The latest reading of 0.4 is broadly in line with its five-year norm, up from -13.6 a month ago and around -24 three to six months ago, but below 24.9 a year ago. Fitter/welder vacancy tightness is the biggest positive contributor (+8.9), while AUD/USD is the biggest negative (-8.5); the tungsten policy proxy is excluded until it has enough history.",
+  "text": "Margin Pulse tracks weighted z-scores of vacancy tightness, AUD/USD and tungsten carbide import prices against their own trailing five-year norms, scaled from -100 to +100. At -18.4 in November 2026, it is below its five-year norm, but has improved from -29.7 a month ago and -39.0 six months ago. Fitter/welder vacancy tightness is the largest positive contributor (+7.2), while tungsten carbide import prices are the largest negative contributor (-18.8).",
   "model": "gpt-5.6-terra",
-  "generated_at": "2026-12-02 22:46 UTC",
-  "facts_hash": "f993ee7d5c4488cd"
+  "generated_at": "2026-12-02 23:05 UTC",
+  "facts_hash": "4c50f8327e292689"
  },
  "technology": {
   "text": "The pipeline holds one lead, one agreement, one cell ordered and one commissioned cell, with no trials or recurring items; stated contracted value is A$2.4 million, all unrecognised. Over the past six months, each of those four stages increased by one, including Komatsu\u2019s first cell becoming operational and a second Komatsu licensing agreement and cell order.",

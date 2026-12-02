@@ -1109,3 +1109,20 @@
 {"ts": "2026-12-02T22:46:15.110644+00:00", "source": "asx_announcements", "status": "ok", "rows": 20, "error": ""}
 {"ts": "2026-12-02T22:46:20.772958+00:00", "source": "lbl_disclosures", "status": "ok", "rows": 0, "error": ""}
 {"ts": "2026-12-02T22:46:20.773572+00:00", "source": "importgenius", "status": "ok", "rows": 0, "error": ""}
+{"ts": "2026-12-02T23:04:12.042432+00:00", "source": "qld_coal", "status": "ok", "rows": 374, "error": ""}
+{"ts": "2026-12-02T23:04:19.753944+00:00", "source": "pilbara_ports", "status": "error", "rows": 0, "error": "pilbara_ports: 93 articles parsed but no tonnage figures found; run probe\nTraceback (most recent call last):\n  File \"/home/runner/work/laserbond-monitor/laserbond-monitor/src/lbl_tracker/ingest/__init__.py\", line 42, in run\n    stats = mod.ingest()\n            ^^^^^^^^^^^^\n  File \"/home/runner/work/laserbond-monitor/laserbond-monitor/src/lbl_tracker/ingest/pilbara_ports.py\", line 165, in ingest\n    return write_observations(SOURCE, fetch())\n                                      ^^^^^^^\n  File \"/home/runner/work/laserbond-monitor/laserbond-monitor/src/lbl_tracker/ingest/pilbara_ports.py\", line 157, in fetch\n    raise RuntimeError(f\"pilbara_ports: {len(to_parse)} articles parsed but no \"\nRuntimeError: pilbara_ports: 93 articles parsed but no tonnage figures found; run probe\n"}
+{"ts": "2026-12-02T23:04:20.852306+00:00", "source": "abs_capex", "status": "ok", "rows": 469, "error": ""}
+{"ts": "2026-12-02T23:04:21.187593+00:00", "source": "abs_exploration", "status": "ok", "rows": 1323, "error": ""}
+{"ts": "2026-12-02T23:04:21.436101+00:00", "source": "nsw_coal_exports", "status": "ok", "rows": 375, "error": ""}
+{"ts": "2026-12-02T23:04:22.689422+00:00", "source": "oem_orders", "status": "ok", "rows": 0, "error": ""}
+{"ts": "2026-12-02T23:04:24.839840+00:00", "source": "rba", "status": "ok", "rows": 1721, "error": ""}
+{"ts": "2026-12-02T23:04:25.500738+00:00", "source": "aisi", "status": "ok", "rows": 4, "error": ""}
+{"ts": "2026-12-02T23:04:27.882504+00:00", "source": "fred_steel", "status": "ok", "rows": 15285, "error": ""}
+{"ts": "2026-12-02T23:04:31.196596+00:00", "source": "census_trade", "status": "ok", "rows": 1320, "error": ""}
+{"ts": "2026-12-02T23:04:54.764424+00:00", "source": "baker_hughes", "status": "ok", "rows": 7648, "error": ""}
+{"ts": "2026-12-02T23:05:15.724379+00:00", "source": "cat_edgar", "status": "ok", "rows": 60, "error": ""}
+{"ts": "2026-12-02T23:05:25.568810+00:00", "source": "jsa_ivi", "status": "ok", "rows": 4712, "error": ""}
+{"ts": "2026-12-02T23:05:35.530781+00:00", "source": "tungsten_news", "status": "ok", "rows": 4, "error": ""}
+{"ts": "2026-12-02T23:05:38.132700+00:00", "source": "asx_announcements", "status": "ok", "rows": 20, "error": ""}
+{"ts": "2026-12-02T23:05:43.277683+00:00", "source": "lbl_disclosures", "status": "ok", "rows": 0, "error": ""}
+{"ts": "2026-12-02T23:05:43.278331+00:00", "source": "importgenius", "status": "ok", "rows": 0, "error": ""}

@@ -1,0 +1,18 @@
+[
+ {
+  "date": "2026-12-02",
+  "fiscal_half": "1H27",
+  "guided": true,
+  "group_rev": 19498998,
+  "pbt": 1270930,
+  "npat": 1043306
+ },
+ {
+  "date": "2026-12-02",
+  "fiscal_half": "2H27",
+  "guided": false,
+  "group_rev": 22558003,
+  "pbt": 2826373,
+  "npat": 2133407
+ }
+]

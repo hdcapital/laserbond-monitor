@@ -2052,7 +2052,7 @@
   "products": {
    "title": "Products Pulse (context only)",
    "latest_month": "2026-11-30",
-   "latest_value": 43.0,
+   "latest_value": 42.1,
    "weight_available": 0.8,
    "last_scored_month": "2026-11-30",
    "history": [
@@ -4450,19 +4450,19 @@
     },
     {
      "month": "2026-10-31",
-     "value": 36.97
+     "value": 35.52
     },
     {
      "month": "2026-11-30",
-     "value": 42.99
+     "value": 42.13
     }
    ]
   },
   "margin": {
    "title": "Margin Pulse",
    "latest_month": "2026-11-30",
-   "latest_value": 0.4,
-   "weight_available": 0.8,
+   "latest_value": -18.4,
+   "weight_available": 1.0,
    "last_scored_month": "2026-11-30",
    "history": [
     {
@@ -4795,579 +4795,579 @@
     },
     {
      "month": "2014-12-31",
-     "value": null
+     "value": 36.26
     },
     {
      "month": "2015-01-31",
-     "value": null
+     "value": 45.95
     },
     {
      "month": "2015-02-28",
-     "value": null
+     "value": 35.0
     },
     {
      "month": "2015-03-31",
-     "value": null
+     "value": 54.13
     },
     {
      "month": "2015-04-30",
-     "value": null
+     "value": 47.33
     },
     {
      "month": "2015-05-31",
-     "value": null
+     "value": 45.83
     },
     {
      "month": "2015-06-30",
-     "value": null
+     "value": 56.37
     },
     {
      "month": "2015-07-31",
-     "value": null
+     "value": 52.65
     },
     {
      "month": "2015-08-31",
-     "value": null
+     "value": 58.16
     },
     {
      "month": "2015-09-30",
-     "value": null
+     "value": 44.54
     },
     {
      "month": "2015-10-31",
-     "value": null
+     "value": 52.58
     },
     {
      "month": "2015-11-30",
-     "value": null
+     "value": 47.55
     },
     {
      "month": "2015-12-31",
-     "value": null
+     "value": 60.95
     },
     {
      "month": "2016-01-31",
-     "value": null
+     "value": 45.33
     },
     {
      "month": "2016-02-29",
-     "value": null
+     "value": 50.86
     },
     {
      "month": "2016-03-31",
-     "value": null
+     "value": 48.88
     },
     {
      "month": "2016-04-30",
-     "value": null
+     "value": 48.48
     },
     {
      "month": "2016-05-31",
-     "value": null
+     "value": 45.04
     },
     {
      "month": "2016-06-30",
-     "value": null
+     "value": 35.16
     },
     {
      "month": "2016-07-31",
-     "value": null
+     "value": 33.38
     },
     {
      "month": "2016-08-31",
-     "value": null
+     "value": 34.55
     },
     {
      "month": "2016-09-30",
-     "value": null
+     "value": 22.38
     },
     {
      "month": "2016-10-31",
-     "value": null
+     "value": 18.31
     },
     {
      "month": "2016-11-30",
-     "value": null
+     "value": 25.28
     },
     {
      "month": "2016-12-31",
-     "value": null
+     "value": 25.3
     },
     {
      "month": "2017-01-31",
-     "value": null
+     "value": 28.43
     },
     {
      "month": "2017-02-28",
-     "value": null
+     "value": 30.79
     },
     {
      "month": "2017-03-31",
-     "value": null
+     "value": -0.79
     },
     {
      "month": "2017-04-30",
-     "value": null
+     "value": -4.92
     },
     {
      "month": "2017-05-31",
-     "value": null
+     "value": -6.55
     },
     {
      "month": "2017-06-30",
-     "value": null
+     "value": -16.34
     },
     {
      "month": "2017-07-31",
-     "value": null
+     "value": -37.19
     },
     {
      "month": "2017-08-31",
-     "value": null
+     "value": -53.65
     },
     {
      "month": "2017-09-30",
-     "value": null
+     "value": -61.2
     },
     {
      "month": "2017-10-31",
-     "value": null
+     "value": -62.52
     },
     {
      "month": "2017-11-30",
-     "value": null
+     "value": -64.79
     },
     {
      "month": "2017-12-31",
-     "value": null
+     "value": -52.45
     },
     {
      "month": "2018-01-31",
-     "value": null
+     "value": -40.82
     },
     {
      "month": "2018-02-28",
-     "value": null
+     "value": -47.11
     },
     {
      "month": "2018-03-31",
-     "value": null
+     "value": -69.14
     },
     {
      "month": "2018-04-30",
-     "value": null
+     "value": -71.08
     },
     {
      "month": "2018-05-31",
-     "value": null
+     "value": -72.04
     },
     {
      "month": "2018-06-30",
-     "value": null
+     "value": -67.47
     },
     {
      "month": "2018-07-31",
-     "value": null
+     "value": -67.99
     },
     {
      "month": "2018-08-31",
-     "value": null
+     "value": -70.56
     },
     {
      "month": "2018-09-30",
-     "value": null
+     "value": -66.29
     },
     {
      "month": "2018-10-31",
-     "value": null
+     "value": -66.49
     },
     {
      "month": "2018-11-30",
-     "value": null
+     "value": -52.09
     },
     {
      "month": "2018-12-31",
-     "value": null
+     "value": -34.59
     },
     {
      "month": "2019-01-31",
-     "value": null
+     "value": -32.83
     },
     {
      "month": "2019-02-28",
-     "value": null
+     "value": -24.06
     },
     {
      "month": "2019-03-31",
-     "value": null
+     "value": -40.25
     },
     {
      "month": "2019-04-30",
-     "value": null
+     "value": -29.56
     },
     {
      "month": "2019-05-31",
-     "value": null
+     "value": -26.75
     },
     {
      "month": "2019-06-30",
-     "value": null
+     "value": -27.87
     },
     {
      "month": "2019-07-31",
-     "value": null
+     "value": -26.85
     },
     {
      "month": "2019-08-31",
-     "value": null
+     "value": -25.01
     },
     {
      "month": "2019-09-30",
-     "value": null
+     "value": -22.88
     },
     {
      "month": "2019-10-31",
-     "value": null
+     "value": -20.71
     },
     {
      "month": "2019-11-30",
-     "value": null
+     "value": -6.67
     },
     {
      "month": "2019-12-31",
-     "value": null
+     "value": 5.59
     },
     {
      "month": "2020-01-31",
-     "value": null
+     "value": -0.01
     },
     {
      "month": "2020-02-29",
-     "value": null
+     "value": -0.1
     },
     {
      "month": "2020-03-31",
-     "value": null
+     "value": 4.8
     },
     {
      "month": "2020-04-30",
-     "value": null
+     "value": 23.55
     },
     {
      "month": "2020-05-31",
-     "value": null
+     "value": 31.95
     },
     {
      "month": "2020-06-30",
-     "value": null
+     "value": 37.91
     },
     {
      "month": "2020-07-31",
-     "value": null
+     "value": 17.97
     },
     {
      "month": "2020-08-31",
-     "value": null
+     "value": 10.43
     },
     {
      "month": "2020-09-30",
-     "value": null
+     "value": -1.63
     },
     {
      "month": "2020-10-31",
-     "value": null
+     "value": 4.95
     },
     {
      "month": "2020-11-30",
-     "value": null
+     "value": -7.68
     },
     {
      "month": "2020-12-31",
-     "value": null
+     "value": 4.09
     },
     {
      "month": "2021-01-31",
-     "value": null
+     "value": -5.35
     },
     {
      "month": "2021-02-28",
-     "value": null
+     "value": -9.78
     },
     {
      "month": "2021-03-31",
-     "value": null
+     "value": -37.96
     },
     {
      "month": "2021-04-30",
-     "value": null
+     "value": -42.75
     },
     {
      "month": "2021-05-31",
-     "value": null
+     "value": -48.68
     },
     {
      "month": "2021-06-30",
-     "value": null
+     "value": -51.14
     },
     {
      "month": "2021-07-31",
-     "value": null
+     "value": -57.75
     },
     {
      "month": "2021-08-31",
-     "value": null
+     "value": -50.56
     },
     {
      "month": "2021-09-30",
-     "value": null
+     "value": -46.76
     },
     {
      "month": "2021-10-31",
-     "value": null
+     "value": -46.3
     },
     {
      "month": "2021-11-30",
-     "value": null
+     "value": -53.24
     },
     {
      "month": "2021-12-31",
-     "value": null
+     "value": -34.34
     },
     {
      "month": "2022-01-31",
-     "value": null
+     "value": -38.22
     },
     {
      "month": "2022-02-28",
-     "value": null
+     "value": -48.78
     },
     {
      "month": "2022-03-31",
-     "value": null
+     "value": -77.76
     },
     {
      "month": "2022-04-30",
-     "value": null
+     "value": -70.2
     },
     {
      "month": "2022-05-31",
-     "value": null
+     "value": -71.31
     },
     {
      "month": "2022-06-30",
-     "value": null
+     "value": -74.85
     },
     {
      "month": "2022-07-31",
-     "value": null
+     "value": -79.04
     },
     {
      "month": "2022-08-31",
-     "value": null
+     "value": -85.23
     },
     {
      "month": "2022-09-30",
-     "value": null
+     "value": -77.65
     },
     {
      "month": "2022-10-31",
-     "value": null
+     "value": -68.81
     },
     {
      "month": "2022-11-30",
-     "value": null
+     "value": -54.56
     },
     {
      "month": "2022-12-31",
-     "value": null
+     "value": -43.26
     },
     {
      "month": "2023-01-31",
-     "value": null
+     "value": -46.91
     },
     {
      "month": "2023-02-28",
-     "value": null
+     "value": -45.29
     },
     {
      "month": "2023-03-31",
-     "value": null
+     "value": -71.79
     },
     {
      "month": "2023-04-30",
-     "value": null
+     "value": -70.39
     },
     {
      "month": "2023-05-31",
-     "value": null
+     "value": -63.78
     },
     {
      "month": "2023-06-30",
-     "value": null
+     "value": -53.72
     },
     {
      "month": "2023-07-31",
-     "value": null
+     "value": -66.0
     },
     {
      "month": "2023-08-31",
-     "value": null
+     "value": -57.02
     },
     {
      "month": "2023-09-30",
-     "value": null
+     "value": -39.15
     },
     {
      "month": "2023-10-31",
-     "value": null
+     "value": -51.93
     },
     {
      "month": "2023-11-30",
-     "value": null
+     "value": -43.1
     },
     {
      "month": "2023-12-31",
-     "value": null
+     "value": -26.44
     },
     {
      "month": "2024-01-31",
-     "value": null
+     "value": -26.48
     },
     {
      "month": "2024-02-29",
-     "value": null
+     "value": -27.34
     },
     {
      "month": "2024-03-31",
-     "value": null
+     "value": -35.17
     },
     {
      "month": "2024-04-30",
-     "value": null
+     "value": -27.68
     },
     {
      "month": "2024-05-31",
-     "value": null
+     "value": -18.99
     },
     {
      "month": "2024-06-30",
-     "value": null
+     "value": -22.98
     },
     {
      "month": "2024-07-31",
-     "value": null
+     "value": -27.32
     },
     {
      "month": "2024-08-31",
-     "value": null
+     "value": -32.47
     },
     {
      "month": "2024-09-30",
-     "value": null
+     "value": -34.6
     },
     {
      "month": "2024-10-31",
-     "value": null
+     "value": -15.23
     },
     {
      "month": "2024-11-30",
-     "value": null
+     "value": -8.85
     },
     {
      "month": "2024-12-31",
-     "value": 42.61
+     "value": 23.96
     },
     {
      "month": "2025-01-31",
-     "value": 49.64
+     "value": 35.88
     },
     {
      "month": "2025-02-28",
-     "value": 39.36
+     "value": 28.08
     },
     {
      "month": "2025-03-31",
-     "value": 27.51
+     "value": 19.41
     },
     {
      "month": "2025-04-30",
-     "value": 34.47
+     "value": 20.01
     },
     {
      "month": "2025-05-31",
-     "value": 19.12
+     "value": 8.34
     },
     {
      "month": "2025-06-30",
-     "value": 18.25
+     "value": 9.58
     },
     {
      "month": "2025-07-31",
-     "value": 11.28
+     "value": 0.46
     },
     {
      "month": "2025-08-31",
-     "value": 20.99
+     "value": 9.92
     },
     {
      "month": "2025-09-30",
-     "value": 11.33
+     "value": 14.1
     },
     {
      "month": "2025-10-31",
-     "value": 16.08
+     "value": -7.14
     },
     {
      "month": "2025-11-30",
-     "value": 24.95
+     "value": -0.04
     },
     {
      "month": "2025-12-31",
-     "value": 27.07
+     "value": 1.65
     },
     {
      "month": "2026-01-31",
-     "value": 15.55
+     "value": -7.56
     },
     {
      "month": "2026-02-28",
-     "value": -11.73
+     "value": -29.38
     },
     {
      "month": "2026-03-31",
-     "value": -24.55
+     "value": -31.26
     },
     {
      "month": "2026-04-30",
-     "value": -20.85
+     "value": -13.01
     },
     {
      "month": "2026-05-31",
-     "value": -23.71
+     "value": -38.97
     },
     {
      "month": "2026-06-30",
-     "value": -7.89
+     "value": -19.84
     },
     {
      "month": "2026-07-31",
-     "value": -10.85
+     "value": -21.31
     },
     {
      "month": "2026-08-31",
-     "value": -24.07
+     "value": -31.61
     },
     {
      "month": "2026-09-30",
-     "value": -27.02
+     "value": -40.39
     },
     {
      "month": "2026-10-31",
-     "value": -13.64
+     "value": -29.68
     },
     {
      "month": "2026-11-30",
-     "value": 0.41
+     "value": -18.44
     }
    ]
   }
@@ -5518,29 +5518,29 @@
     "series": "bh.rigcount_na_total",
     "label": "Baker Hughes NA rig count",
     "weight": 0.1,
-    "score": 2.853486356576254,
-    "raw_score": 2.853486356576254,
-    "z": 0.07133715891440635,
-    "value": 814.0,
-    "stale_months": 1,
-    "as_of": "2026-10-31",
+    "score": 11.402639130214506,
+    "raw_score": 11.402639130214506,
+    "z": 0.2850659782553627,
+    "value": 833.75,
+    "stale_months": 0,
+    "as_of": "2026-11-30",
     "inverted": false,
     "weight_used": 0.125,
-    "contribution": 0.35668579457203176
+    "contribution": 1.4253298912768133
    },
    {
     "series": "bh.rigcount_intl_total",
     "label": "Baker Hughes intl rig count",
     "weight": 0.2,
-    "score": 79.95568851108614,
-    "raw_score": 79.95568851108614,
-    "z": 1.9988922127771536,
-    "value": 1122.0,
-    "stale_months": 2,
-    "as_of": "2026-09-30",
+    "score": 72.26812482239973,
+    "raw_score": 72.26812482239973,
+    "z": 1.806703120559993,
+    "value": 1111.0,
+    "stale_months": 1,
+    "as_of": "2026-10-31",
     "inverted": false,
     "weight_used": 0.25,
-    "contribution": 19.988922127771534
+    "contribution": 18.067031205599932
    },
    {
     "series": "rba.audusd",
@@ -5569,8 +5569,8 @@
     "stale_months": 1,
     "as_of": "2026-10-31",
     "inverted": true,
-    "weight_used": 0.5625,
-    "contribution": 8.944197442803604
+    "weight_used": 0.45,
+    "contribution": 7.155357954242884
    },
    {
     "series": "rba.audusd",
@@ -5583,14 +5583,22 @@
     "stale_months": 0,
     "as_of": "2026-11-30",
     "inverted": true,
-    "weight_used": 0.43749999999999994,
-    "contribution": -8.536763217618915
+    "weight_used": 0.35,
+    "contribution": -6.829410574095133
    },
    {
-    "series": "tungsten.flag_count",
-    "label": "Tungsten policy flags (proxy)",
+    "series": "census.tungsten_carbide.unit_value_usd",
+    "label": "Tungsten carbide import price (US$/kg)",
     "weight": 0.2,
-    "status": "NO DATA"
+    "score": -93.85093181609575,
+    "raw_score": 93.85093181609575,
+    "z": 2.3462732954023937,
+    "value": 67.40811868021795,
+    "stale_months": 2,
+    "as_of": "2026-09-30",
+    "inverted": true,
+    "weight_used": 0.2,
+    "contribution": -18.77018636321915
    }
   ]
  },
