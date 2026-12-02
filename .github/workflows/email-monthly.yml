@@ -29,6 +29,7 @@ jobs:
           python -m lbl_tracker.cli backtest || true
           python -m lbl_tracker.cli commentary || true
           python -m lbl_tracker.cli dashboard
+          python -m lbl_tracker.cli forecast
 
       - name: Send brief
         env:
