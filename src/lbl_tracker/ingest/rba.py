@@ -18,7 +18,7 @@ import logging
 import pandas as pd
 
 from ..http import get
-from ..store import log_gap, now_utc, write_observations
+from ..store import log_gap, now_utc, write_observations, run_once
 
 log = logging.getLogger("lbl_tracker.rba")
 
@@ -123,9 +123,30 @@ def fetch() -> pd.DataFrame:
     if not frames:
         raise RuntimeError("RBA: no series parsed at all")
     # Blank cells (e.g. FX holidays) are kept as NULL rows - they are what
-    # the source published, never filled.
-    return pd.concat(frames, ignore_index=True)
+    # the source published, never filled. The exception is rows dated in the
+    # future: table I2 pre-prints the next few month-ends with empty cells,
+    # which stored a "latest date" three months ahead of any real data.
+    out = pd.concat(frames, ignore_index=True)
+    future = (pd.to_datetime(out["date"]) > pd.Timestamp(retrieved).tz_localize(None)) \
+        & out["value"].isna()
+    return out[~future].reset_index(drop=True)
+
+
+def _purge_future_nulls() -> dict:
+    """One-off: remove the empty future month-ends stored before 2026-12."""
+    from ..store import purge_observations, read_observations
+    obs = read_observations([SOURCE])
+    now = pd.Timestamp(now_utc()).tz_localize(None)
+    bad = obs[obs["value"].isna() & (pd.to_datetime(obs["date"]) > now)]
+    removed = 0
+    for sid, grp in bad.groupby("series_id"):
+        removed += purge_observations(SOURCE, sid, "empty future-dated row pre-printed "
+                                      "by the RBA table (never a published value)",
+                                      dates=grp["date"].tolist())
+    return {"removed": removed}
 
 
 def ingest() -> dict:
-    return write_observations(SOURCE, fetch())
+    stats = write_observations(SOURCE, fetch())
+    run_once("2026-12-rba-future-null-rows", _purge_future_nulls)
+    return stats

@@ -1,0 +1,5 @@
+issued,fiscal_half,metric,low,high,basis,source_url,note
+2025-02-21,2H25,group_rev,22200000,25100000,range,https://announcements.asx.com.au/asxpdf/20250221/pdf/06frw9qghlkh6r.pdf,1H25 Appendix 4D outlook
+2025-02-21,2H25,pbt,2400000,3100000,range,https://announcements.asx.com.au/asxpdf/20250221/pdf/06frw9qghlkh6r.pdf,1H25 Appendix 4D outlook
+2026-11-26,1H27,group_rev,19000000,20000000,range,https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03167587-2A1713318,Trading update: 1H FY27 revenue $19.0m-$20.0m; revenue and earnings below pcp
+2026-11-26,2H27,group_rev,25161094,25161094,statement,https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03167587-2A1713318,"Trading update: 2H FY27 expected 'in line with 2H FY26' (2H26 revenue shown). A statement, not a range - the forecast is NOT conditioned on it"

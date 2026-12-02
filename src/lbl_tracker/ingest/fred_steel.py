@@ -1,4 +1,10 @@
-"""FRED: US Census M3 new orders, iron & steel mills (monthly).
+"""FRED series (public, no key needed): US steel new orders plus the
+commodity prices configured under config.yaml -> fred.series.
+
+Each config entry `name: FRED_ID` is stored as `fred.<name>`.
+`steel_new_orders` is the original series; the commodity prices (coal,
+diesel, copper, iron ore) were added 2026-12 as forecast-model inputs
+and dashboard context.
 
 Uses the FRED API when FRED_API_KEY is set (preferred, per config). The
 series id is configured in config.yaml (fred.series.steel_new_orders) and
@@ -59,18 +65,41 @@ def fetch_csv(series: str) -> pd.DataFrame:
     })
 
 
-def fetch() -> pd.DataFrame:
-    series = fred_series_id()
+def fetch_one(name: str, series: str) -> pd.DataFrame:
     api_key = os.environ.get("FRED_API_KEY", "").strip()
     if api_key:
         df = fetch_api(series, api_key)
     else:
         log.warning("FRED_API_KEY not set; using public fredgraph.csv for %s", series)
         df = fetch_csv(series)
-    df["series_id"] = "fred.steel_new_orders"
+    df = df.dropna(subset=["value"])   # FRED marks unpublished days with "."
+    if df.empty:
+        raise RuntimeError(f"FRED {series}: no numeric observations")
+    df["series_id"] = f"fred.{name}"
     df["retrieved_at"] = now_utc()
     return df
 
 
+def fetch() -> pd.DataFrame:
+    series = cfg("fred", "series", default={"steel_new_orders": fred_series_id()})
+    frames, errors = [], []
+    for name, fred_id in series.items():
+        try:
+            frames.append(fetch_one(name, fred_id))
+        except Exception as exc:  # noqa: BLE001 - one bad id must not drop the rest
+            errors.append(f"{name}/{fred_id}: {exc}")
+    if errors:
+        # Good series are still written by ingest(); the error surfaces after.
+        fetch.errors = errors
+    else:
+        fetch.errors = []
+    if not frames:
+        raise RuntimeError(f"FRED: every series failed: {errors}")
+    return pd.concat(frames, ignore_index=True)
+
+
 def ingest() -> dict:
-    return write_observations(SOURCE, fetch())
+    stats = write_observations(SOURCE, fetch())
+    if getattr(fetch, "errors", None):
+        raise RuntimeError(f"FRED: some series failed (others stored): {fetch.errors}")
+    return stats

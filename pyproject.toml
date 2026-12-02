@@ -20,6 +20,9 @@ dependencies = [
     "html5lib>=1.1",
     "PyYAML>=6.0",
     "python-dateutil>=2.8",
+    "numpy>=1.26",
+    # forecast track-record charts (docs/img/*.png)
+    "matplotlib>=3.8",
 ]
 
 [project.optional-dependencies]

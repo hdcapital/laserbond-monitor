@@ -34,7 +34,7 @@ jobs:
           # No --strict here: under `bash -e` without pipefail, tee swallowed
           # its exit code anyway. The gate below runs after the commit so
           # successful sources' data is never lost to a failing one.
-          python -m lbl_tracker.cli ingest asx_announcements tungsten_news \
+          python -m lbl_tracker.cli ingest asx_announcements lbl_disclosures tungsten_news \
             | tee poll-result.json
 
       - name: Refresh pulses + dashboard
@@ -45,6 +45,8 @@ jobs:
           python -m lbl_tracker.cli pulses
           python -m lbl_tracker.cli commentary || true
           python -m lbl_tracker.cli dashboard
+          # never let a forecast error block the data commit below
+          python -m lbl_tracker.cli forecast || echo "::warning::forecast step failed"
 
       - name: Commit store + dashboard
         run: |

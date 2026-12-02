@@ -305,7 +305,8 @@ footer{margin-top:48px;color:var(--muted);font-size:12px;border-top:1px solid va
 <div class="wrap">
 <header>
   <h1>LBL Tracker</h1>
-  <p>External-data nowcast for LaserBond (ASX:LBL) &middot; built <span id="built"></span></p>
+  <p>External-data nowcast for LaserBond (ASX:LBL) &middot; built <span id="built"></span>
+  &middot; <a href="forecast.html"><b>Earnings forecast &amp; track record &rarr;</b></a></p>
 </header>
 <h2>Pulses <span class="pill">(&minus;100 &hellip; +100, 5-yr rolling z-score composites &mdash; weights in config.yaml)</span></h2>
 <div class="cards" id="pulseCards"></div>
