@@ -6,21 +6,21 @@
   "facts_hash": "6344519d8cd7d716"
  },
  "products": {
-  "text": "Products Pulse combines weighted z-scores of its listed inputs against their own trailing five-year norms, scaled from -100 to +100. At 47.5 in December 2026, it is above its five-year norm and has risen from 19.8 a year earlier, led by US iron and steel-mill new orders (+25.0) and international rig count (+20.0); no input is a negative contributor. Both Baker Hughes rig-count values are blocked and reflect the last retrieved, rather than current, data.",
+  "text": "This composite tracks Products Pulse using weighted z-scores of the listed inputs against their own trailing five-year norms, scaled from -100 to +100; its latest reading of +43.0 is above that norm. It has risen from +37.0 one month ago and +29.4 three months ago, led by US new orders, iron & steel mills (+25.0 contribution), while inverted AUD/USD is the largest negative contributor (-3.7); both Baker Hughes rig-count inputs are blocked, so their values are last retrieved rather than current.",
   "model": "gpt-5.6-terra",
-  "generated_at": "2026-12-01 09:33 UTC",
-  "facts_hash": "a880b296a7bd7694"
+  "generated_at": "2026-12-02 22:46 UTC",
+  "facts_hash": "727f09cfcbcbdd95"
  },
  "margin": {
-  "text": "Margin Pulse tracks weighted z-scores of its inputs against their trailing 5-year norms, scaled from -100 to +100. The latest reading is +11.0, above its 5-year norm, up from +0.4 a month ago and -27.0 three months ago; fitter/welder vacancy tightness is the biggest positive contributor (+8.9), while AUD/USD is the smallest and only negative-relative input (+2.1 after inversion). Tungsten policy flags are excluded because they lack enough history for a 5-year z-score.",
+  "text": "Margin Pulse tracks weighted z-scores of labour tightness and AUD/USD against their own trailing five-year norms, scaled from -100 to +100. The latest reading of 0.4 is broadly in line with its five-year norm, up from -13.6 a month ago and around -24 three to six months ago, but below 24.9 a year ago. Fitter/welder vacancy tightness is the biggest positive contributor (+8.9), while AUD/USD is the biggest negative (-8.5); the tungsten policy proxy is excluded until it has enough history.",
   "model": "gpt-5.6-terra",
-  "generated_at": "2026-12-01 09:34 UTC",
-  "facts_hash": "3f8d397bfccd7b3c"
+  "generated_at": "2026-12-02 22:46 UTC",
+  "facts_hash": "f993ee7d5c4488cd"
  },
  "technology": {
-  "text": "The pipeline holds 2 leads, 6 agreements, 1 cell ordered and 5 commissioned cells, with $7.2 million in stated contracted value, all unrecognised. Over the past six months, Komatsu\u2019s first $2.4 million cell was commissioned and a second agreement and cell order were added, alongside a Metal 7 collaboration agreement.",
+  "text": "The pipeline holds one lead, one agreement, one cell ordered and one commissioned cell, with no trials or recurring items; stated contracted value is A$2.4 million, all unrecognised. Over the past six months, each of those four stages increased by one, including Komatsu\u2019s first cell becoming operational and a second Komatsu licensing agreement and cell order.",
   "model": "gpt-5.6-terra",
-  "generated_at": "2026-11-26 21:50 UTC",
-  "facts_hash": "394766892213e422"
+  "generated_at": "2026-12-02 22:46 UTC",
+  "facts_hash": "2f18c245ef9e5c58"
  }
 }

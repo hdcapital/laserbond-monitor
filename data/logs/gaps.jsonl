@@ -271,3 +271,15 @@
 {"ts": "2026-11-24T04:56:09.356532+00:00", "source": "cat_edgar", "series_id": "cat.resource_industries_yoy_pct", "detail": "3 month(s) inside the published history still unparsed: ['2019-09', '2019-10', '2019-11']"}
 {"ts": "2026-12-01T09:33:05.946801+00:00", "source": "baker_hughes", "series_id": "*", "detail": "ingest failed: BLOCKED: rigcount.bakerhughes.com answers HTTP 403 Access Denied on all 3 pages - publisher edge refuses this client/network"}
 {"ts": "2026-12-01T09:33:25.874303+00:00", "source": "cat_edgar", "series_id": "cat.resource_industries_yoy_pct", "detail": "3 month(s) inside the published history still unparsed: ['2019-09', '2019-10', '2019-11']"}
+{"ts": "2026-12-02T22:45:23.344120+00:00", "source": "rba", "series_id": "rba.commodity_index_aud", "detail": "PURGED 3 row(s): empty future-dated row pre-printed by the RBA table (never a published value) [2026-12-31=nan, 2027-01-31=nan, 2027-02-28=nan]"}
+{"ts": "2026-12-02T22:45:26.641992+00:00", "source": "baker_hughes", "series_id": "*", "detail": "ingest failed: BLOCKED: rigcount.bakerhughes.com answers HTTP 403 Access Denied on all 3 pages - publisher edge refuses this client/network"}
+{"ts": "2026-12-02T22:45:49.198089+00:00", "source": "cat_edgar", "series_id": "cat.resource_industries_yoy_pct", "detail": "3 month(s) inside the published history still unparsed: ['2019-09', '2019-10', '2019-11']"}
+{"ts": "2026-12-02T22:46:15.855541+00:00", "source": "lbl_disclosures", "series_id": "2924-03167587-2A1713318", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T22:46:16.133013+00:00", "source": "lbl_disclosures", "series_id": "2924-03152519-2A1705912", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T22:46:16.484971+00:00", "source": "lbl_disclosures", "series_id": "2924-03152438-2A1705871", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T22:46:16.727459+00:00", "source": "lbl_disclosures", "series_id": "2924-03151433-2A1705449", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T22:46:17.044139+00:00", "source": "lbl_disclosures", "series_id": "2924-03148730-2A1704217", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T22:46:17.931875+00:00", "source": "lbl_disclosures", "series_id": "2924-03123571-2A1690739", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T22:46:18.871616+00:00", "source": "lbl_disclosures", "series_id": "2924-03123430-2A1690671", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T22:46:19.215693+00:00", "source": "lbl_disclosures", "series_id": "2924-03123422-2A1690661", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-02T22:46:20.771423+00:00", "source": "lbl_disclosures", "series_id": "2924-03123383-2A1690639", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}

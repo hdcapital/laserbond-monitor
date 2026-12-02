@@ -2050,11 +2050,11 @@
    ]
   },
   "products": {
-   "title": "Products Pulse",
-   "latest_month": "2026-12-31",
-   "latest_value": 47.5,
+   "title": "Products Pulse (context only)",
+   "latest_month": "2026-11-30",
+   "latest_value": 43.0,
    "weight_available": 0.8,
-   "last_scored_month": "2026-12-31",
+   "last_scored_month": "2026-11-30",
    "history": [
     {
      "month": "1976-12-31",
@@ -4455,19 +4455,15 @@
     {
      "month": "2026-11-30",
      "value": 42.99
-    },
-    {
-     "month": "2026-12-31",
-     "value": 47.53
     }
    ]
   },
   "margin": {
    "title": "Margin Pulse",
-   "latest_month": "2026-12-31",
-   "latest_value": 11.0,
+   "latest_month": "2026-11-30",
+   "latest_value": 0.4,
    "weight_available": 0.8,
-   "last_scored_month": "2026-12-31",
+   "last_scored_month": "2026-11-30",
    "history": [
     {
      "month": "2008-02-29",
@@ -5372,10 +5368,6 @@
     {
      "month": "2026-11-30",
      "value": 0.41
-    },
-    {
-     "month": "2026-12-31",
-     "value": 11.01
     }
    ]
   }
@@ -5490,7 +5482,7 @@
     "raw_score": 6.928465180980947,
     "z": 0.17321162952452368,
     "value": 8.0,
-    "stale_months": 3,
+    "stale_months": 2,
     "as_of": "2026-09-30",
     "inverted": false,
     "weight_used": 0.18749999999999997,
@@ -5510,7 +5502,7 @@
     "raw_score": 100.0,
     "z": 2.7821074344093226,
     "value": 32866.0,
-    "stale_months": 2,
+    "stale_months": 1,
     "as_of": "2026-10-31",
     "inverted": false,
     "weight_used": 0.25,
@@ -5530,7 +5522,7 @@
     "raw_score": 2.853486356576254,
     "z": 0.07133715891440635,
     "value": 814.0,
-    "stale_months": 2,
+    "stale_months": 1,
     "as_of": "2026-10-31",
     "inverted": false,
     "weight_used": 0.125,
@@ -5544,7 +5536,7 @@
     "raw_score": 79.95568851108614,
     "z": 1.9988922127771536,
     "value": 1122.0,
-    "stale_months": 3,
+    "stale_months": 2,
     "as_of": "2026-09-30",
     "inverted": false,
     "weight_used": 0.25,
@@ -5554,15 +5546,15 @@
     "series": "rba.audusd",
     "label": "AUD/USD (inverted)",
     "weight": 0.15,
-    "score": 4.710626626451681,
-    "raw_score": -4.710626626451681,
-    "z": -0.11776566566129203,
-    "value": 0.664,
+    "score": -19.51260164027181,
+    "raw_score": 19.51260164027181,
+    "z": 0.48781504100679524,
+    "value": 0.6790333333333334,
     "stale_months": 0,
-    "as_of": "2026-12-31",
+    "as_of": "2026-11-30",
     "inverted": true,
     "weight_used": 0.18749999999999997,
-    "contribution": 0.8832424924596901
+    "contribution": -3.658612807550964
    }
   ],
   "margin": [
@@ -5574,7 +5566,7 @@
     "raw_score": -15.900795453873076,
     "z": -0.3975198863468269,
     "value": 4676.3333299999995,
-    "stale_months": 2,
+    "stale_months": 1,
     "as_of": "2026-10-31",
     "inverted": true,
     "weight_used": 0.5625,
@@ -5584,15 +5576,15 @@
     "series": "rba.audusd",
     "label": "AUD/USD",
     "weight": 0.35,
-    "score": 4.710626626451681,
-    "raw_score": -4.710626626451681,
-    "z": -0.11776566566129203,
-    "value": 0.664,
+    "score": -19.51260164027181,
+    "raw_score": 19.51260164027181,
+    "z": 0.48781504100679524,
+    "value": 0.6790333333333334,
     "stale_months": 0,
-    "as_of": "2026-12-31",
+    "as_of": "2026-11-30",
     "inverted": true,
     "weight_used": 0.43749999999999994,
-    "contribution": 2.0608991490726103
+    "contribution": -8.536763217618915
    },
    {
     "series": "tungsten.flag_count",
@@ -5612,12 +5604,13 @@
    "commissioned",
    "recurring"
   ],
+  "basis": "deals at furthest stage reached (restatements not double-counted)",
   "stage_counts": {
-   "lead": 2,
+   "lead": 1,
    "trial": 0,
-   "agreement": 6,
+   "agreement": 1,
    "cell_ordered": 1,
-   "commissioned": 5,
+   "commissioned": 1,
    "recurring": 0
   },
   "stage_counts_6m_ago": {
@@ -5629,16 +5622,62 @@
    "recurring": 0
   },
   "stage_deltas_6m": {
-   "lead": 2,
+   "lead": 1,
    "trial": 0,
-   "agreement": 6,
+   "agreement": 1,
    "cell_ordered": 1,
-   "commissioned": 5,
+   "commissioned": 1,
    "recurring": 0
   },
-  "contracted_value_aud_where_stated": 7200000.0,
+  "contracted_value_aud_where_stated": 2400000.0,
   "recognised_aud_where_stated": 0.0,
-  "contracted_unrecognised_aud_where_stated": 7200000.0,
+  "contracted_unrecognised_aud_where_stated": 2400000.0,
+  "deals": [
+   {
+    "deal": "komatsu-1",
+    "counterparty": "Komatsu",
+    "stage": "commissioned",
+    "first_seen": "2026-08-19",
+    "last_seen": "2026-11-26",
+    "value_aud": 2400000.0,
+    "recognised_aud": null,
+    "mentions": 9,
+    "description": "\"Komatsu's first laser cladding cell, delivered on time and on budget, is now in operation.\""
+   },
+   {
+    "deal": "komatsu-2",
+    "counterparty": "Komatsu",
+    "stage": "cell_ordered",
+    "first_seen": "2026-10-14",
+    "last_seen": "2026-10-21",
+    "value_aud": NaN,
+    "recognised_aud": null,
+    "mentions": 2,
+    "description": "Laserbond \"signed a second licensing agreement with Komatsu... covering a second modular laser cladding cell for Komatsu\u2019s Perth facility.\""
+   },
+   {
+    "deal": "metal-7-1",
+    "counterparty": "Metal 7 Inc",
+    "stage": "agreement",
+    "first_seen": "2026-10-21",
+    "last_seen": "2026-10-21",
+    "value_aud": NaN,
+    "recognised_aud": null,
+    "mentions": 1,
+    "description": "Laserbond entered a Collaboration Agreement with Metal 7 under which Metal 7 owns customer relationships while Laserbond retains and licenses its intellectual property."
+   },
+   {
+    "deal": "unnamed",
+    "counterparty": NaN,
+    "stage": "lead",
+    "first_seen": "2026-08-19",
+    "last_seen": "2026-08-20",
+    "value_aud": NaN,
+    "recognised_aud": null,
+    "mentions": 2,
+    "description": "\u201cFurther global laser cell opportunities, with discussions underway for additional cells in new markets.\u201d"
+   }
+  ],
   "events": [
    {
     "id": "92ef68c6d46581e0",
