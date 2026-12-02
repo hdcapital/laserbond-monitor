@@ -57,6 +57,15 @@ fred:
     copper_usd: PCOPPUSDM           # copper, US$/t, monthly (IMF)
     iron_ore_usd: PIORECRUSDM       # iron ore 62% CFR China, US$/t, monthly (IMF)
 
+census:
+  # US Census International Trade API (free key in CENSUS_API_KEY). HTS lines:
+  # 2849.90.30.00 tungsten carbide, 8101.10.00.00 tungsten powders,
+  # 8413.91 parts of liquid pumps (country 6021 = Australia).
+  series:
+    tungsten_carbide: {commodity: "2849903000", level: HS10}
+    tungsten_powder: {commodity: "8101100000", level: HS10}
+    pump_parts_from_australia: {commodity: "841391", level: HS6, country: "6021"}
+
 # ---------------------------------------------------------------------------
 # Pulse composites. Each component references a stored series_id.
 # z-scores use a 5-year (60 month) rolling window, require >= 24 months of
@@ -117,7 +126,11 @@ pulses:
     components:
       - {series: jsa.ivi_trades_tightness, weight: 0.45, invert: true, max_stale_months: 3, label: "Fitter/welder vacancy tightness"}
       - {series: rba.audusd, weight: 0.35, invert: true, max_stale_months: 2, label: "AUD/USD"}
-      - {series: tungsten.flag_count, weight: 0.20, invert: true, max_stale_months: 2, label: "Tungsten policy flags (proxy)"}
+      # 2026-12: an actual transacted price (US import unit value of tungsten
+      # carbide, US$/kg, monthly from 2013) replaces the news-headline count,
+      # which never had enough history to score. Still a prior, not a fitted
+      # weight; tungsten.flag_count stays in the store as an event log.
+      - {series: census.tungsten_carbide.unit_value_usd, weight: 0.20, invert: true, max_stale_months: 4, label: "Tungsten carbide import price (US$/kg)"}
   # Technology Pipeline is intentionally NOT a scored composite; it is an
   # event table rendered as facts (see analytics/pulses.py: technology_pipeline).
 

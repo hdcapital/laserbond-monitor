@@ -119,3 +119,18 @@ def test_ungrounded_disclosure_figures_are_dropped():
     assert cleaned["guidance"][0]["low_aud"] == 19000000
     assert cleaned["guidance"][0]["high_aud"] is None
     assert len(cleaned["reported"]) == 1 and len(dropped) == 2
+
+
+def test_census_parser_takes_the_total_row_only():
+    from lbl_tracker.ingest import census_trade as ct
+    payload = [["CTY_CODE", "CTY_NAME", "GEN_VAL_MO", "GEN_QY1_MO", "UNIT_QY1", "time"],
+               ["-", "TOTAL FOR ALL COUNTRIES", "3000", "30", "KG", "2026-01"],
+               ["5700", "CHINA", "2000", "20", "KG", "2026-01"],
+               ["0003", "EUROPEAN UNION", "1000", "10", "KG", "2026-01"]]
+    out = ct.parse(payload, None)
+    assert out["value"].tolist() == [3000] and out["quantity"].tolist() == [30]
+    assert ct.parse(payload, "5700")["value"].tolist() == [2000]
+    with pytest.raises(ct.CensusError):
+        ct.parse(payload[:1] + payload[2:], None)      # no total row: never sum
+    with pytest.raises(ct.CensusError):
+        ct.parse({"error": "x"}, None)

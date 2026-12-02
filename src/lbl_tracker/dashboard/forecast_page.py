@@ -88,44 +88,6 @@ def _line_chart(plt, path, title, subtitle, labels, actual, series, fan=None,
     plt.close(fig)
 
 
-def _error_chart(plt, path, metrics):
-    """One small panel per measure (each has its own unit - never one axis)."""
-    panels = []
-    if "services" in metrics:
-        m = metrics["services"]
-        panels.append((f"Services revenue\n(% miss, {m['n']} halves)",
-                       [("Model", m["model"], BLUE),
-                        ("Same as last half", m["naive_last"], ORANGE)]))
-    if "group_revenue" in metrics:
-        m = metrics["group_revenue"]
-        panels.append((f"Group revenue\n(% miss, {m['n']} halves)",
-                       [("Model", m["model"], BLUE),
-                        ("Same as last half", m["naive_last"], ORANGE),
-                        ("Same half last year", m["naive_yoy"], MUTED)]))
-    if "pbt" in metrics:
-        m = metrics["pbt"]
-        panels.append((f"Profit before tax\n(A$m miss, {m['n']} halves)",
-                       [("Model", m["model"], BLUE),
-                        ("Same as last half", m["naive_last"], ORANGE),
-                        ("Same half last year", m["naive_yoy"], MUTED)]))
-    fig, axes = plt.subplots(1, len(panels), figsize=(9.6, 3.3), dpi=160)
-    for ax, (title, bars) in zip(axes, panels):
-        for i, (name, val, color) in enumerate(bars):
-            y = len(bars) - 1 - i
-            ax.barh(y, val, height=0.62, color=color)
-            ax.text(val * 1.03, y, f"{val:g}", va="center", fontsize=9.5, color=INK)
-        ax.set_yticks(range(len(bars)))
-        ax.set_yticklabels([b[0] for b in bars][::-1], fontsize=9, color=INK)
-        ax.set_xlim(0, max(b[1] for b in bars) * 1.22)
-        ax.grid(axis="y", visible=False)
-        ax.set_title(title, loc="left", fontsize=10, color=INK2)
-    fig.suptitle("Average out-of-sample miss by method (shorter is better)",
-                 x=0.012, ha="left", fontsize=12.5, color=INK, fontweight="bold")
-    fig.tight_layout(rect=(0, 0, 1, 0.93))
-    fig.savefig(path, facecolor=SURFACE)
-    plt.close(fig)
-
-
 def _fmt(v, nd=2):
     return "–" if v is None else f"{v / 1e6:,.{nd}f}"
 
@@ -172,44 +134,40 @@ def build() -> str:
     _line_chart(
         plt, img / "forecast_group_revenue.png",
         "Group revenue: forecast made at the start of each half vs what was reported",
-        f"Average miss {gr.get('model')}% for the model vs {gr.get('naive_last')}% for "
-        f"'same as last half' over {gr.get('n')} halves - no edge at group level",
+        f"Average miss {gr.get('model')}% over {gr.get('n')} halves",
         labels, [_m(r["group_actual"]) for r in bt],
-        [("Model (made 6 months ahead)", [_m(r["group_model"]) for r in bt], BLUE, "-"),
-         ("Naive: same as last half", [_m(r["group_naive_last"]) for r in bt], ORANGE, (0, (4, 2)))],
+        [("Forecast (made 6 months ahead)", [_m(r["group_model"]) for r in bt], BLUE, "-")],
         fan=fan("group_rev"), guide=gfor("group_rev"))
     sv = m.get("services", {})
     _line_chart(
         plt, img / "forecast_services.png",
-        "Services revenue: the leading-indicator model has been modestly better than naive",
-        f"Average miss {sv.get('model')}% vs {sv.get('naive_last')}% for 'same as last half' "
-        f"({sv.get('n')} halves, {sv.get('first')}-{sv.get('last')})",
+        "Services revenue: forecast from leading indicators vs what was reported",
+        f"Average miss {sv.get('model')}% ({sv.get('n')} halves, {sv.get('first')}-{sv.get('last')})",
         labels, [_m(r["services_actual"]) for r in bt],
-        [("Model (made 6 months ahead)",
+        [("Forecast (made 6 months ahead)",
           [_m(r["services_model"]) if r["services_method"] == "indicator model" else None for r in bt],
-          BLUE, "-"),
-         ("Naive: same as last half", [_m(r["services_naive_last"]) for r in bt], ORANGE, (0, (4, 2)))],
+          BLUE, "-")],
         fan=fan("services_rev"))
     pr = m.get("products", {})
     _line_chart(
         plt, img / "forecast_products.png",
-        "Products revenue: nothing external beats 'same as last half'",
+        "Products revenue: forecast (the last reported half) vs what was reported",
         f"Average miss {pr.get('model')}% over {pr.get('n')} halves; two OEM customers' "
         "ordering decisions drive the swings",
         labels, [_m(r["products_actual"]) for r in bt],
-        [("Model = last reported half", [_m(r["products_model"]) for r in bt], BLUE, "-")],
+        [("Forecast = last reported half", [_m(r["products_model"]) for r in bt], BLUE, "-")],
         fan=fan("products_rev"))
     pb = m.get("pbt", {})
     _line_chart(
         plt, img / "forecast_pbt.png",
         "Profit before tax: forecast made at the start of each half vs reported",
-        f"Average miss A${pb.get('model')}m for the model vs A${pb.get('naive_yoy')}m for "
-        f"'same half last year' and A${pb.get('naive_last')}m for 'same as last half'",
+        f"Average miss A${pb.get('model')}m over {pb.get('n')} halves",
         labels, [_m(r["pbt_actual"]) for r in bt],
-        [("Model (made 6 months ahead)", [_m(r["pbt_model"]) for r in bt], BLUE, "-"),
-         ("Naive: same half last year", [_m(r["pbt_naive_yoy"]) for r in bt], ORANGE, (0, (4, 2)))],
+        [("Forecast (made 6 months ahead)", [_m(r["pbt_model"]) for r in bt], BLUE, "-")],
         fan=fan("pbt"), guide=gfor("pbt"))
-    _error_chart(plt, img / "forecast_errors.png", m)
+    stale = img / "forecast_errors.png"       # naive-comparison chart, retired 2026-12
+    if stale.exists():
+        stale.unlink()
 
     # ---- tables ----------------------------------------------------------
     fc_rows = []
@@ -223,10 +181,9 @@ def build() -> str:
             fc_rows.append([f["fiscal_half"], name, _fmt(q["p10"]),
                             f"<b>{_fmt(q['p50'])}</b>", _fmt(q["p90"])])
     bt_rows = [[r["fiscal_half"], _fmt(r["group_actual"]), _fmt(r["group_model"]),
-                _fmt(r["group_naive_last"]), _fmt(r["services_actual"]),
-                _fmt(r["services_model"]), _fmt(r["products_actual"]),
-                _fmt(r["products_model"]), _fmt(r["pbt_actual"]), _fmt(r["pbt_model"]),
-                _fmt(r["pbt_naive_yoy"])] for r in bt]
+                _fmt(r["services_actual"]), _fmt(r["services_model"]),
+                _fmt(r["products_actual"]), _fmt(r["products_model"]),
+                _fmt(r["pbt_actual"]), _fmt(r["pbt_model"])] for r in bt]
     ind_rows = [[i["fiscal_half"], html.escape(i["label"]),
                  "–" if i["value"] is None else f"{i['value']:+.1f}",
                  "–" if i["z"] is None else f"{i['z']:+.2f}"] for i in d["indicators"]]
@@ -272,15 +229,14 @@ All figures A$m.</p>
 {_table(["Half", "Line", "P10", "Median", "P90"], fc_rows)}
 <ul>{''.join(notes)}</ul>
 <h2>Track record</h2>
-<img src="img/forecast_group_revenue.png" alt="Group revenue: actual, model and naive forecasts by half, with forecast ranges">
-<img src="img/forecast_services.png" alt="Services revenue: actual, model and naive forecasts by half">
+<img src="img/forecast_group_revenue.png" alt="Group revenue: actual and forecast by half, with forecast ranges">
+<img src="img/forecast_services.png" alt="Services revenue: actual and forecast by half">
 <img src="img/forecast_products.png" alt="Products revenue: actual and last-half forecast by half">
-<img src="img/forecast_pbt.png" alt="Profit before tax: actual, model and naive forecasts by half">
-<img src="img/forecast_errors.png" alt="Average out-of-sample miss by method">
+<img src="img/forecast_pbt.png" alt="Profit before tax: actual and forecast by half">
 <details open><summary>Backtest numbers</summary>
-{_table(["Half", "Group actual", "Group model", "Group naive", "Services actual",
-         "Services model", "Products actual", "Products model", "PBT actual",
-         "PBT model", "PBT same half last yr"], bt_rows)}</details>
+{_table(["Half", "Group actual", "Group forecast", "Services actual",
+         "Services forecast", "Products actual", "Products forecast", "PBT actual",
+         "PBT forecast"], bt_rows)}</details>
 <h2>Services leading indicators</h2>
 <p class="small">Each is a six-month average ending at the start of the half shown
 (year-on-year % change, or the growth rate itself), and its z-score against its own

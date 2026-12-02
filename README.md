@@ -78,7 +78,7 @@ tool's value is a disciplined range and a live scorecard, not a proven edge.
 |---|---|
 | **Services Pulse** | NSW coal export value, RBA commodity index, ABS mining capex (actual + expectations), QLD coal tonnes, Pilbara iron ore, metres drilled |
 | **Products Pulse (context only)** | Weir orders growth, US steel, rig counts, AUD - **no tested link to Products revenue** (rank correlation negative on 22 halves) |
-| **Margin Pulse** | tungsten policy flags (proxy) + fitter/welder vacancy tightness + AUD — all inverted (higher pulse = margin tailwind) |
+| **Margin Pulse** | tungsten carbide import price (US Census) + fitter/welder vacancy tightness + AUD — all inverted (higher pulse = margin tailwind) |
 | **Technology Pipeline** | deals at their furthest stage (lead → trial → agreement → cell ordered → commissioned → recurring), contracted value where stated — **facts, never scored** |
 
 Pulses are −100…+100 composites of 5-year rolling z-scores (window,
@@ -130,6 +130,7 @@ Cron triggers run on the **default branch**; enable GitHub Pages
 | `OPENAI_API_KEY` | announcement PDF classification (Emeco/Mitchell/Mader/LBL Technology events) and LBL guidance/trading extraction (`lbl_disclosures`, every figure checked against the PDF text); model set by repo variable `OPENAI_MODEL` (default `gpt-5-mini` in config.yaml) |
 | `SMTP_HOST/PORT/USER/PASSWORD/FROM/TO` | monthly email brief. Gmail: host `smtp.gmail.com`, port `587`, user/from = the Gmail address, password = a 16-char [App Password](https://myaccount.google.com/apppasswords) (needs 2-Step Verification; regular passwords won't work) |
 | `SEC_CONTACT_EMAIL` | polite EDGAR User-Agent (optional) |
+| `CENSUS_API_KEY` | free US Census trade API key - tungsten carbide / powder import prices and pump-part imports from Australia (dormant without it) |
 | `IMPORTGENIUS_API_KEY` | optional bill-of-lading module (dormant without it) |
 
 ## Backtest

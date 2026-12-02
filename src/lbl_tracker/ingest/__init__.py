@@ -19,6 +19,7 @@ INGESTERS = [
     "rba",
     "aisi",
     "fred_steel",
+    "census_trade",
     "baker_hughes",
     "cat_edgar",
     "jsa_ivi",

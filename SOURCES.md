@@ -33,6 +33,8 @@ series is ever stubbed: anything unavailable is NULL/NO DATA and logged to
 | `data/manual/lbl_filings.csv` | LBL annual reports and Appendix 4Ds, FY16-FY26, from announcements.asx.com.au and laserbond.com's own archive (`/investor-relations/financial-reports/`, which holds every report back to 2008) | **VERIFIED** - 255 of 255 exact figures found in source text (`lbl-tracker verify-filings`, 2026-12-03) | Second halves derived as FY minus 1H. The Dec-2018 Appendix 4D is a scanned image; its figures were taken from the Dec-2019 comparatives instead. |
 | `events/lbl_disclosures` | LBL announcements already in `events/announcements`, re-read for guidance, reported figures, trading direction and stated reasons | **NOT YET RUN** - needs `OPENAI_API_KEY`, so it first runs in CI; every extracted figure must be present in the PDF text or it is dropped | Replaces nothing: the Technology-events extraction is unchanged. |
 
+| `census.tungsten_carbide.*`, `census.tungsten_powder.*`, `census.pump_parts_from_australia.*` (`value_usd`, `quantity`, `unit_value_usd`) | US Census International Trade API, `timeseries/intltrade/imports/hs` (HTS 2849.90.30.00, 8101.10.00.00; HS 8413.91 from Australia). Needs the free `CENSUS_API_KEY`; dormant without it | see the live smoke test `test_census_trade` | Monthly from 2013. The tungsten carbide unit value replaces the headline count in the Margin Pulse. Only the API's own all-countries total row is used; country rows are never summed. |
+
 Tested and NOT added: ABS exports of pumps and parts from NSW/SA (SITC 742/743)
 as a read on Products shipments - no relationship with Products revenue on
 20 halves. AIP terminal gate diesel prices - the download sits behind a
