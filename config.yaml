@@ -49,6 +49,13 @@ fred:
   # 2026-08-20 via fredgraph.csv - see SOURCES.md.
   series:
     steel_new_orders: A31SNO
+    # Added 2026-12 (all verified live via fredgraph.csv): commodity prices
+    # used by the forecast model (coal) and shown as context (the rest).
+    coal_au_usd: PCOALAUUSDM        # Newcastle thermal coal, US$/t, monthly (IMF)
+    diesel_usgulf_usd: DDFUELUSGULF # US Gulf ULSD, US$/gal, daily - diesel cost proxy
+    brent_usd: DCOILBRENTEU         # Brent, US$/bbl, daily
+    copper_usd: PCOPPUSDM           # copper, US$/t, monthly (IMF)
+    iron_ore_usd: PIORECRUSDM       # iron ore 62% CFR China, US$/t, monthly (IMF)
 
 # ---------------------------------------------------------------------------
 # Pulse composites. Each component references a stored series_id.
@@ -61,12 +68,13 @@ fred:
 pulses:
   services:
     title: "Services Pulse"
-    # Weights recalibrated 2026-08-21 against actual LBL segment history
-    # (FY21-FY26 halves + FY16-FY26 annual, from LBL filings): NSW coal
-    # export values, RBA commodity prices and capex EXPECTATIONS lead
-    # Services revenue by 6-12 months; Pilbara throughput carried no
-    # signal and metres drilled correlated negatively. Composite check:
-    # r=+0.83 (p=0.003) at 6-month lead vs +0.52 for the old weights.
+    # Reproducible check (2026-12, `lbl-tracker backtest`, 22 halves 1H16-2H26
+    # from data/manual/lbl_filings.csv): this pulse vs same-half Services
+    # growth has a rank correlation of about +0.45 at 0-9 month leads.
+    # The r=+0.83 quoted here previously came from 10 halves and could not
+    # be reproduced (the history file was empty). Weights below are
+    # therefore PRIORS, not fitted values. The forecast model
+    # (forecast.services_leads) uses four of these inputs with equal weights.
     components:
       - {series: abs.merch_exp.nsw_coal_value, weight: 0.20, invert: false, max_stale_months: 4, label: "NSW coal export value"}
       - {series: rba.commodity_index_aud, weight: 0.20, invert: false, max_stale_months: 3, label: "RBA commodity price index"}
@@ -81,19 +89,15 @@ pulses:
       - {series: pilbara.iron_ore_throughput_mt, weight: 0.10, invert: false, max_stale_months: 3, label: "Pilbara Ports iron ore"}
       - {series: abs.exploration.metres_drilled_total, weight: 0.05, invert: false, max_stale_months: 5, label: "ABS metres drilled"}
   products:
-    title: "Products Pulse"
-    # Validation (2026-08-21, vs actual LBL segment history): the segment
-    # is ~2 customers' order flow (Weir, FLSmidth). Weir orders growth -
-    # document-grounded extraction from Weir's own statements (Minerals
-    # figure, group fallback; every number verified present in the source
-    # text) - is the only leading input found: r=+0.59 / rho=+0.74 at a
-    # 6-month lead (n=10, p=0.07). At 0.15 it lifts the composite's fit
-    # to r=+0.71 (p=0.023) from +0.41. An earlier same-day attempt was
-    # purged for lacking grounding (see SOURCES.md row n) - this weight
-    # is based on the re-extracted, grounded history only. FLSmidth order
-    # intake is stored but unweighted (archive gap 2019-2025 prevents
-    # validation on the recent sample). Still read this pulse with more
-    # caution than Services.
+    title: "Products Pulse (context only)"
+    # CONTEXT ONLY. On 22 halves this pulse's rank correlation with Products
+    # revenue growth is NEGATIVE at every lead (-0.07 to -0.39), and Weir
+    # orders growth alone is +0.07 at a 6-month lead (the +0.74 quoted here
+    # previously was 10 halves). Products is ~100% Weir + FLSmidth (their
+    # combined revenue per the economic-dependency note equals the segment),
+    # and what moves it is their own procurement and inventory decisions,
+    # which no macro series here captures. The forecast model does not use
+    # this pulse; it is kept as a read on the customers' end markets.
     components:
       - {series: weir.orders_growth_pct, weight: 0.15, invert: false, max_stale_months: 6, label: "Weir orders growth"}
       - {series: aisi.capacity_utilisation_pct, weight: 0.15, invert: false, max_stale_months: 2, label: "AISI raw-steel capacity utilisation"}
@@ -125,3 +129,37 @@ zscore:
 backtest:
   lags_months: [0, 3, 6, 9, 12]
   manual_history: data/manual/lbl_segment_history.csv
+
+# ---------------------------------------------------------------------------
+# Earnings forecast (analytics/forecast.py). Everything here was fixed
+# BEFORE looking at out-of-sample results except where a comment says so;
+# the walk-forward backtest re-estimates the single slope at every step
+# using only earlier halves. See docs/forecast.html for the track record.
+# ---------------------------------------------------------------------------
+forecast:
+  # Services: equal-weight composite of leading indicators, each measured
+  # as the 6-month average ending at the START of the half being forecast
+  # (less its publication lag), so the forecast exists six months before
+  # the half ends. kind: yoy = log change vs the same window a year
+  # earlier; level = the series is already a growth rate.
+  services_leads:
+    - {name: nsw_coal_value,   series: abs.merch_exp.nsw_coal_value, kind: yoy,   pub_lag_months: 2, label: "NSW coal export value"}
+    - {name: coal_price_aud,   series: fred.coal_au_usd, fx: rba.audusd_monthly, kind: yoy, pub_lag_months: 1, label: "Newcastle coal price (A$)"}
+    - {name: weir_orders,      series: weir.orders_growth_pct,       kind: level, pub_lag_months: 2, label: "Weir orders growth"}
+    - {name: fitter_vacancies, series: jsa.ivi.3232.aust,            kind: yoy,   pub_lag_months: 1, label: "Fitter/machinist job ads"}
+  ridge_lambda: 2.0
+  min_train_halves: 5
+  backtest_start: 1H20          # first half forecast out of sample
+  # Products: no external indicator beat "same as last half" out of sample
+  # (Weir orders growth: r=+0.07 at a 6-month lead on 20 halves), so the
+  # model is the last reported half and the uncertainty band does the work.
+  products_model: last_half
+  technology:
+    # Recurring licence/consumables run-rate = median of halves with no
+    # cell delivery; cell deliveries come from data/manual/lbl_tech_schedule.csv
+    cell_delivery_threshold_aud: 1000000
+    cell_gross_margin_pct: 73.0   # 2H26 Technology margin (Komatsu cell 1), derived from filings
+  guidance_tolerance_pct: 2.5     # accept simulated totals this far outside a guided range
+  tax_rate: 0.30                  # on profit excluding the (already taxed) associate share
+  simulations: 20000
+  seed: 20261203

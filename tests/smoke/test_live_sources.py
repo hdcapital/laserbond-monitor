@@ -94,6 +94,9 @@ def test_fred_steel():
     df = fetch()
     assert_obs_schema(df)
     assert_fresh(df, "fred.steel_new_orders", 120)
+    # commodity prices feeding the forecast model / context (added 2026-12)
+    assert_fresh(df, "fred.coal_au_usd", 120)
+    assert_fresh(df, "fred.diesel_usgulf_usd", 30)
     dates = pd.to_datetime(df["date"])
     assert (pd.Timestamp.now() - dates.min()).days > 365 * 10, "history too shallow"
 

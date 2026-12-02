@@ -134,8 +134,41 @@ def render() -> tuple[str, str, str]:
     blocked = [f for f in freshness if f["status"] == "BLOCKED"]
     discontinued = [f for f in freshness if f["status"] == "DISCONTINUED"]
 
+    # ---- earnings forecast (docs/data/forecast.json, if built) -------------
+    fc_path = REPO_ROOT / "docs" / "data" / "forecast.json"
+    forecasts = (json.loads(fc_path.read_text()).get("forecasts", [])
+                 if fc_path.exists() else [])
+    fc_lines, fc_rows = [], ""
+
+    def _rng(q):
+        return (f"{q['p50'] / 1e6:.1f} ({q['p10'] / 1e6:.1f} to {q['p90'] / 1e6:.1f})")
+
+    for f in forecasts:
+        q = f["forecast"]
+        tag = " [within company guidance]" if f.get("guidance") else " [model only]"
+        fc_lines.append(f"  {f['fiscal_half']}{tag}: revenue {_rng(q['group_rev'])}, "
+                        f"PBT {_rng(q['pbt'])}, NPAT {_rng(q['npat'])}  (A$m, median and P10-P90)")
+        fc_rows += (
+            f'<tr><td style="padding:5px 0;font-size:13px;font-weight:700;color:{INK};">'
+            f'{_esc(f["fiscal_half"])}<div style="font-size:10px;font-weight:400;color:{MUTED};">'
+            f'{"within company guidance" if f.get("guidance") else "model only"}</div></td>'
+            + "".join(f'<td style="padding:5px 0 5px 12px;font-size:13px;color:{INK2};">'
+                      f'<span style="font-size:10px;color:{MUTED};">{lab}</span><br>'
+                      f'<b style="color:{INK};">{q[k]["p50"] / 1e6:.1f}</b> '
+                      f'<span style="font-size:11px;">({q[k]["p10"] / 1e6:.1f}–{q[k]["p90"] / 1e6:.1f})</span></td>'
+                      for k, lab in (("group_rev", "Revenue"), ("pbt", "PBT"), ("npat", "NPAT")))
+            + "</tr>")
+    forecast_html = (
+        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{fc_rows}</table>'
+        f'<div style="font-size:11px;color:{MUTED};padding-top:4px;">A$m, median with the '
+        f'P10–P90 range. Track record and assumptions: '
+        f'<a href="{_esc(dash_url.rstrip("/"))}/forecast.html" style="color:{BLUE};">forecast page</a>.</div>'
+        if fc_rows else "")
+
     # ---- text version -----------------------------------------------------
     lines = [f"LBL Tracker monthly brief ({month})", ""]
+    if fc_lines:
+        lines += ["Earnings forecast:"] + fc_lines + [""]
     for name, p in pulses.items():
         val = p.get("latest_value")
         lines.append(f"  {p.get('title', name):<18} "
@@ -278,6 +311,7 @@ def render() -> tuple[str, str, str]:
   <div style="font-size:12px;color:{MUTED};">Monthly brief · {_esc(month)} ·
   external-data nowcast for LaserBond (ASX:LBL)</div>
 </td></tr>
+{_section("Earnings forecast", forecast_html, "ranges, not point estimates") if forecast_html else ""}
 {_section("Pulses", pulses_html)}
 {_section("Technology pipeline", tech_html, "facts from classified announcements — never scored")}
 {_section("Data health", health_html)}

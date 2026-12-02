@@ -1,0 +1,1022 @@
+{
+ "generated_at": "2026-12-02 22:30 UTC",
+ "history": [
+  {
+   "fiscal_half": "1H16",
+   "basis": "reported",
+   "services_rev": 3244622.0,
+   "products_rev": 1494690.0,
+   "technology_rev": 0.0,
+   "group_rev": 4739312.0,
+   "gross_profit": null,
+   "ebitda": -20929.0,
+   "pbt": null,
+   "npat": null,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "2H16",
+   "basis": "derived",
+   "services_rev": 3597950.0,
+   "products_rev": 2178318.0,
+   "technology_rev": 0.0,
+   "group_rev": 5776269.0,
+   "gross_profit": null,
+   "ebitda": 661395.0,
+   "pbt": null,
+   "npat": null,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "1H17",
+   "basis": "reported",
+   "services_rev": 3748317.0,
+   "products_rev": 2424859.0,
+   "technology_rev": 0.0,
+   "group_rev": 6173176.0,
+   "gross_profit": null,
+   "ebitda": 877898.0,
+   "pbt": 483032.0,
+   "npat": 372463.0,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "2H17",
+   "basis": "derived",
+   "services_rev": 3488888.0,
+   "products_rev": 2650885.0,
+   "technology_rev": 1438468.0,
+   "group_rev": 7578241.0,
+   "gross_profit": null,
+   "ebitda": 1571345.0,
+   "pbt": 1027685.0,
+   "npat": 740429.0,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "1H18",
+   "basis": "reported",
+   "services_rev": 4862066.0,
+   "products_rev": 2360431.0,
+   "technology_rev": 0.0,
+   "group_rev": 7222497.0,
+   "gross_profit": null,
+   "ebitda": 578580.0,
+   "pbt": 224402.0,
+   "npat": 160400.0,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "2H18",
+   "basis": "derived",
+   "services_rev": 5177934.0,
+   "products_rev": 3247569.0,
+   "technology_rev": 0.0,
+   "group_rev": 8425649.0,
+   "gross_profit": null,
+   "ebitda": null,
+   "pbt": null,
+   "npat": 807349.0,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "1H19",
+   "basis": "reported",
+   "services_rev": 5693680.0,
+   "products_rev": 4795931.0,
+   "technology_rev": 0.0,
+   "group_rev": 10489611.0,
+   "gross_profit": 4955155.0,
+   "ebitda": 2068855.0,
+   "pbt": 1608117.0,
+   "npat": 1179728.0,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "2H19",
+   "basis": "derived",
+   "services_rev": 5481373.0,
+   "products_rev": 4336298.0,
+   "technology_rev": 2359918.0,
+   "group_rev": 12177589.0,
+   "gross_profit": 5787567.0,
+   "ebitda": 2835572.0,
+   "pbt": 2226750.0,
+   "npat": 1629676.0,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "1H20",
+   "basis": "reported",
+   "services_rev": 6893706.0,
+   "products_rev": 4361442.0,
+   "technology_rev": 0.0,
+   "group_rev": 11255148.0,
+   "gross_profit": 5586446.0,
+   "ebitda": 2747218.0,
+   "pbt": 1575415.0,
+   "npat": 1156301.0,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "2H20",
+   "basis": "derived",
+   "services_rev": 5936878.0,
+   "products_rev": 4805018.0,
+   "technology_rev": 180220.0,
+   "group_rev": 10922116.0,
+   "gross_profit": 5936340.0,
+   "ebitda": 3437799.0,
+   "pbt": 2189632.0,
+   "npat": 1648760.0,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "1H21",
+   "basis": "reported",
+   "services_rev": 5446099.0,
+   "products_rev": 6331581.0,
+   "technology_rev": 20430.0,
+   "group_rev": 11798110.0,
+   "gross_profit": 5989419.0,
+   "ebitda": 3096172.0,
+   "pbt": 1698013.0,
+   "npat": 1188349.0,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "2H21",
+   "basis": "derived",
+   "services_rev": 6192841.0,
+   "products_rev": 6623032.0,
+   "technology_rev": 50470.0,
+   "group_rev": 12866343.0,
+   "gross_profit": 6598556.0,
+   "ebitda": 3286377.0,
+   "pbt": 1666867.0,
+   "npat": 1649765.0,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "1H22",
+   "basis": "reported",
+   "services_rev": 5776356.0,
+   "products_rev": 7501442.0,
+   "technology_rev": 100340.0,
+   "group_rev": 13378138.0,
+   "gross_profit": 7263426.0,
+   "ebitda": 3367976.0,
+   "pbt": 1863388.0,
+   "npat": 1522122.0,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "2H22",
+   "basis": "derived",
+   "services_rev": 7922863.0,
+   "products_rev": 7462658.0,
+   "technology_rev": 1947460.0,
+   "group_rev": 17332981.0,
+   "gross_profit": 9437760.0,
+   "ebitda": 5308383.0,
+   "pbt": 3467983.0,
+   "npat": 2106629.0,
+   "services_margin_pct": null,
+   "products_margin_pct": null,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "1H23",
+   "basis": "reported",
+   "services_rev": 9691344.0,
+   "products_rev": 8938172.0,
+   "technology_rev": 22200.0,
+   "group_rev": 18651716.0,
+   "gross_profit": 9661186.0,
+   "ebitda": 4618144.0,
+   "pbt": 2739913.0,
+   "npat": 2000063.0,
+   "services_margin_pct": 55.6,
+   "products_margin_pct": 47.6,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "2H23",
+   "basis": "derived",
+   "services_rev": 10953152.0,
+   "products_rev": 8888882.0,
+   "technology_rev": 118654.0,
+   "group_rev": 19960688.0,
+   "gross_profit": 10801826.0,
+   "ebitda": 5578734.0,
+   "pbt": 3627202.0,
+   "npat": 2758486.0,
+   "services_margin_pct": 55.8,
+   "products_margin_pct": 52.0,
+   "technology_margin_pct": null,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "1H24",
+   "basis": "reported",
+   "services_rev": 11187623.0,
+   "products_rev": 8672756.0,
+   "technology_rev": 422730.0,
+   "group_rev": 20283109.0,
+   "gross_profit": 10579035.0,
+   "ebitda": 4198619.0,
+   "pbt": 2160499.0,
+   "npat": 1688677.0,
+   "services_margin_pct": 55.8,
+   "products_margin_pct": 47.8,
+   "technology_margin_pct": 44.2,
+   "associate_profit": null
+  },
+  {
+   "fiscal_half": "2H24",
+   "basis": "derived",
+   "services_rev": 12199631.0,
+   "products_rev": 7876385.0,
+   "technology_rev": 1624465.0,
+   "group_rev": 21700481.0,
+   "gross_profit": 11062928.0,
+   "ebitda": 5251083.0,
+   "pbt": 3054574.0,
+   "npat": 1834080.0,
+   "services_margin_pct": 51.6,
+   "products_margin_pct": 54.3,
+   "technology_margin_pct": 30.8,
+   "associate_profit": 503329.0
+  },
+  {
+   "fiscal_half": "1H25",
+   "basis": "reported",
+   "services_rev": 13066980.0,
+   "products_rev": 6291607.0,
+   "technology_rev": 938709.0,
+   "group_rev": 20297296.0,
+   "gross_profit": 10093261.0,
+   "ebitda": 3290871.0,
+   "pbt": 1302290.0,
+   "npat": 1020368.0,
+   "services_margin_pct": 50.8,
+   "products_margin_pct": 48.6,
+   "technology_margin_pct": 42.4,
+   "associate_profit": 381659.0
+  },
+  {
+   "fiscal_half": "2H25",
+   "basis": "derived",
+   "services_rev": 14620700.0,
+   "products_rev": 8441755.0,
+   "technology_rev": 115894.0,
+   "group_rev": 23178349.0,
+   "gross_profit": 12693590.0,
+   "ebitda": 5734947.0,
+   "pbt": 3685151.0,
+   "npat": 2824416.0,
+   "services_margin_pct": 56.1,
+   "products_margin_pct": 53.0,
+   "technology_margin_pct": 17.8,
+   "associate_profit": 355633.0
+  },
+  {
+   "fiscal_half": "1H26",
+   "basis": "reported",
+   "services_rev": 14264157.0,
+   "products_rev": 8440689.0,
+   "technology_rev": 304030.0,
+   "group_rev": 23008876.0,
+   "gross_profit": 12350320.0,
+   "ebitda": 5188396.0,
+   "pbt": 3273153.0,
+   "npat": 2215947.0,
+   "services_margin_pct": 58.3,
+   "products_margin_pct": 47.1,
+   "technology_margin_pct": 19.2,
+   "associate_profit": 372659.0
+  },
+  {
+   "fiscal_half": "2H26",
+   "basis": "derived",
+   "services_rev": 13048567.0,
+   "products_rev": 9018409.0,
+   "technology_rev": 3094118.0,
+   "group_rev": 25161094.0,
+   "gross_profit": 12245632.0,
+   "ebitda": 5170611.0,
+   "pbt": 3191268.0,
+   "npat": 2692874.0,
+   "services_margin_pct": 57.7,
+   "products_margin_pct": 27.5,
+   "technology_margin_pct": 73.1,
+   "associate_profit": 654756.0
+  }
+ ],
+ "backtest": [
+  {
+   "fiscal_half": "1H20",
+   "services_actual": 6893706.0,
+   "services_model": 5481373.0,
+   "services_method": "last half (indicators unavailable)",
+   "services_naive_last": 5481373.0,
+   "products_actual": 4361442.0,
+   "products_model": 4336298.0,
+   "technology_actual": 0.0,
+   "technology_model": 0.0,
+   "group_actual": 11255148.0,
+   "group_model": 9817671.0,
+   "group_naive_last": 12177589.0,
+   "group_naive_yoy": 10489611.0,
+   "pbt_actual": 1575415.0,
+   "pbt_model": 1393159.6069790698,
+   "pbt_bridge_given_revenue": 1889150.2077896083,
+   "pbt_naive_last": 2226750.0,
+   "pbt_naive_yoy": 1608117.0,
+   "composite_z": -0.0070943033
+  },
+  {
+   "fiscal_half": "2H20",
+   "services_actual": 5936878.0,
+   "services_model": 6893706.0,
+   "services_method": "last half (indicators unavailable)",
+   "services_naive_last": 6893706.0,
+   "products_actual": 4805018.0,
+   "products_model": 4361442.0,
+   "technology_actual": 180220.0,
+   "technology_model": 0.0,
+   "group_actual": 10922116.0,
+   "group_model": 11255148.0,
+   "group_naive_last": 11255148.0,
+   "group_naive_yoy": 12177589.0,
+   "pbt_actual": 2189632.0,
+   "pbt_model": 1738874.6729973177,
+   "pbt_bridge_given_revenue": 1618239.2884486965,
+   "pbt_naive_last": 1575415.0,
+   "pbt_naive_yoy": 2226750.0,
+   "composite_z": -1.3850354376
+  },
+  {
+   "fiscal_half": "1H21",
+   "services_actual": 5446099.0,
+   "services_model": 5721657.252433528,
+   "services_method": "indicator model",
+   "services_naive_last": 5936878.0,
+   "products_actual": 6331581.0,
+   "products_model": 4805018.0,
+   "technology_actual": 20430.0,
+   "technology_model": 0.0,
+   "group_actual": 11798110.0,
+   "group_model": 10526675.252433527,
+   "group_naive_last": 10922116.0,
+   "group_naive_yoy": 11255148.0,
+   "pbt_actual": 1698013.0,
+   "pbt_model": 1661899.9010731266,
+   "pbt_bridge_given_revenue": 2169949.24915863,
+   "pbt_naive_last": 2189632.0,
+   "pbt_naive_yoy": 1575415.0,
+   "composite_z": -1.5002064452
+  },
+  {
+   "fiscal_half": "2H21",
+   "services_actual": 6192841.0,
+   "services_model": 5147944.579440532,
+   "services_method": "indicator model",
+   "services_naive_last": 5446099.0,
+   "products_actual": 6623032.0,
+   "products_model": 6331581.0,
+   "technology_actual": 50470.0,
+   "technology_model": 0.0,
+   "group_actual": 12866343.0,
+   "group_model": 11479525.579440532,
+   "group_naive_last": 11798110.0,
+   "group_naive_yoy": 10922116.0,
+   "pbt_actual": 1666867.0,
+   "pbt_model": 2000267.7010308919,
+   "pbt_bridge_given_revenue": 2564607.0484169195,
+   "pbt_naive_last": 1698013.0,
+   "pbt_naive_yoy": 2189632.0,
+   "composite_z": -1.5698742005
+  },
+  {
+   "fiscal_half": "1H22",
+   "services_actual": 5776356.0,
+   "services_model": 6445258.192521037,
+   "services_method": "indicator model",
+   "services_naive_last": 6192841.0,
+   "products_actual": 7501442.0,
+   "products_model": 6623032.0,
+   "technology_actual": 100340.0,
+   "technology_model": 0.0,
+   "group_actual": 13378138.0,
+   "group_model": 13068290.192521036,
+   "group_naive_last": 12866343.0,
+   "group_naive_yoy": 11798110.0,
+   "pbt_actual": 1863388.0,
+   "pbt_model": 1964039.4738466563,
+   "pbt_bridge_given_revenue": 2083163.4582131286,
+   "pbt_naive_last": 1666867.0,
+   "pbt_naive_yoy": 1698013.0,
+   "composite_z": -0.0793627313
+  },
+  {
+   "fiscal_half": "2H22",
+   "services_actual": 7922863.0,
+   "services_model": 6378584.46051524,
+   "services_method": "indicator model",
+   "services_naive_last": 5776356.0,
+   "products_actual": 7462658.0,
+   "products_model": 7501442.0,
+   "technology_actual": 1947460.0,
+   "technology_model": 20430.0,
+   "group_actual": 17332981.0,
+   "group_model": 13900456.46051524,
+   "group_naive_last": 13378138.0,
+   "group_naive_yoy": 12866343.0,
+   "pbt_actual": 3467983.0,
+   "pbt_model": 2065231.6553233205,
+   "pbt_bridge_given_revenue": 3405894.1556830676,
+   "pbt_naive_last": 1863388.0,
+   "pbt_naive_yoy": 1666867.0,
+   "composite_z": 2.7734741251
+  },
+  {
+   "fiscal_half": "1H23",
+   "services_actual": 9691344.0,
+   "services_model": 9364490.638958998,
+   "services_method": "indicator model",
+   "services_naive_last": 7922863.0,
+   "products_actual": 8938172.0,
+   "products_model": 7462658.0,
+   "technology_actual": 22200.0,
+   "technology_model": 35450.0,
+   "group_actual": 18651716.0,
+   "group_model": 16862598.638958998,
+   "group_naive_last": 17332981.0,
+   "group_naive_yoy": 13378138.0,
+   "pbt_actual": 2739913.0,
+   "pbt_model": 3286643.0820579417,
+   "pbt_bridge_given_revenue": 4025664.263927456,
+   "pbt_naive_last": 3467983.0,
+   "pbt_naive_yoy": 1863388.0,
+   "composite_z": 2.232894216
+  },
+  {
+   "fiscal_half": "2H23",
+   "services_actual": 10953152.0,
+   "services_model": 11083674.899367288,
+   "services_method": "indicator model",
+   "services_naive_last": 9691344.0,
+   "products_actual": 8888882.0,
+   "products_model": 8938172.0,
+   "technology_actual": 118654.0,
+   "technology_model": 36335.0,
+   "group_actual": 19960688.0,
+   "group_model": 20058181.899367288,
+   "group_naive_last": 18651716.0,
+   "group_naive_yoy": 17332981.0,
+   "pbt_actual": 3627202.0,
+   "pbt_model": 3946851.474179848,
+   "pbt_bridge_given_revenue": 3907484.517274826,
+   "pbt_naive_last": 2739913.0,
+   "pbt_naive_yoy": 3467983.0,
+   "composite_z": 1.5010631882
+  },
+  {
+   "fiscal_half": "1H24",
+   "services_actual": 11187623.0,
+   "services_model": 11603182.964937782,
+   "services_method": "indicator model",
+   "services_naive_last": 10953152.0,
+   "products_actual": 8672756.0,
+   "products_model": 8888882.0,
+   "technology_actual": 422730.0,
+   "technology_model": 50470.0,
+   "group_actual": 20283109.0,
+   "group_model": 20542534.964937784,
+   "group_naive_last": 19960688.0,
+   "group_naive_yoy": 18651716.0,
+   "pbt_actual": 2160499.0,
+   "pbt_model": 3666337.8945117863,
+   "pbt_bridge_given_revenue": 3563442.187611878,
+   "pbt_naive_last": 3627202.0,
+   "pbt_naive_yoy": 2739913.0,
+   "composite_z": 0.1056118585
+  },
+  {
+   "fiscal_half": "2H24",
+   "services_actual": 12199631.0,
+   "services_model": 10958203.552228147,
+   "services_method": "indicator model",
+   "services_naive_last": 11187623.0,
+   "products_actual": 7876385.0,
+   "products_model": 8672756.0,
+   "technology_actual": 1624465.0,
+   "technology_model": 100340.0,
+   "group_actual": 21700481.0,
+   "group_model": 19731299.552228145,
+   "group_naive_last": 20283109.0,
+   "group_naive_yoy": 19960688.0,
+   "pbt_actual": 3054574.0,
+   "pbt_model": 2744190.6422557225,
+   "pbt_bridge_given_revenue": 3506651.157512622,
+   "pbt_naive_last": 2160499.0,
+   "pbt_naive_yoy": 3627202.0,
+   "composite_z": -1.2587276988
+  },
+  {
+   "fiscal_half": "1H25",
+   "services_actual": 13066980.0,
+   "services_model": 12297124.277872331,
+   "services_method": "indicator model",
+   "services_naive_last": 12199631.0,
+   "products_actual": 6291607.0,
+   "products_model": 7876385.0,
+   "technology_actual": 938709.0,
+   "technology_model": 75405.0,
+   "group_actual": 20297296.0,
+   "group_model": 20248914.27787233,
+   "group_naive_last": 21700481.0,
+   "group_naive_yoy": 20283109.0,
+   "pbt_actual": 1302290.0,
+   "pbt_model": 2592599.8063348653,
+   "pbt_bridge_given_revenue": 2610234.355200249,
+   "pbt_naive_last": 3054574.0,
+   "pbt_naive_yoy": 2160499.0,
+   "composite_z": -1.0247937088
+  },
+  {
+   "fiscal_half": "2H25",
+   "services_actual": 14620700.0,
+   "services_model": 13477059.428553503,
+   "services_method": "indicator model",
+   "services_naive_last": 13066980.0,
+   "products_actual": 8441755.0,
+   "products_model": 6291607.0,
+   "technology_actual": 115894.0,
+   "technology_model": 109497.0,
+   "group_actual": 23178349.0,
+   "group_model": 19878163.428553503,
+   "group_naive_last": 20297296.0,
+   "group_naive_yoy": 21700481.0,
+   "pbt_actual": 3685151.0,
+   "pbt_model": 1728991.7091122866,
+   "pbt_bridge_given_revenue": 2860369.8722192794,
+   "pbt_naive_last": 1302290.0,
+   "pbt_naive_yoy": 3054574.0,
+   "composite_z": -0.6861231275
+  },
+  {
+   "fiscal_half": "1H26",
+   "services_actual": 14264157.0,
+   "services_model": 15203156.887427054,
+   "services_method": "indicator model",
+   "services_naive_last": 14620700.0,
+   "products_actual": 8440689.0,
+   "products_model": 8441755.0,
+   "technology_actual": 304030.0,
+   "technology_model": 117274.0,
+   "group_actual": 23008876.0,
+   "group_model": 23762185.887427054,
+   "group_naive_last": 23178349.0,
+   "group_naive_yoy": 20297296.0,
+   "pbt_actual": 3273153.0,
+   "pbt_model": 3164527.3117423225,
+   "pbt_bridge_given_revenue": 2896560.574886732,
+   "pbt_naive_last": 3685151.0,
+   "pbt_naive_yoy": 1302290.0,
+   "composite_z": -0.6584043844
+  },
+  {
+   "fiscal_half": "2H26",
+   "services_actual": 13048567.0,
+   "services_model": 14802957.705597406,
+   "services_method": "indicator model",
+   "services_naive_last": 14264157.0,
+   "products_actual": 9018409.0,
+   "products_model": 8440689.0,
+   "technology_actual": 3094118.0,
+   "technology_model": 211342.0,
+   "group_actual": 25161094.0,
+   "group_model": 23454988.705597408,
+   "group_naive_last": 23008876.0,
+   "group_naive_yoy": 23178349.0,
+   "pbt_actual": 3191268.0,
+   "pbt_model": 3625054.2143860525,
+   "pbt_bridge_given_revenue": 4275864.374241368,
+   "pbt_naive_last": 3273153.0,
+   "pbt_naive_yoy": 3685151.0,
+   "composite_z": -0.5892152939
+  }
+ ],
+ "metrics": {
+  "services": {
+   "n": 12,
+   "unit": "mean abs % error",
+   "model": 8.8,
+   "naive_last": 10.4,
+   "first": "1H21",
+   "last": "2H26"
+  },
+  "products": {
+   "n": 14,
+   "unit": "mean abs % error",
+   "model": 9.8,
+   "note": "model IS the last-half naive forecast",
+   "first": "1H20",
+   "last": "2H26"
+  },
+  "group_revenue": {
+   "n": 14,
+   "unit": "mean abs % error",
+   "model": 7.5,
+   "naive_last": 7.4,
+   "naive_yoy": 11.4,
+   "first": "1H20",
+   "last": "2H26"
+  },
+  "pbt": {
+   "n": 14,
+   "unit": "mean abs error, A$m",
+   "model": 0.64,
+   "naive_last": 0.87,
+   "naive_yoy": 0.63,
+   "first": "1H20",
+   "last": "2H26"
+  },
+  "pbt_given_revenue": {
+   "n": 14,
+   "unit": "mean abs error, A$m",
+   "model": 0.68,
+   "naive_last": 0.87,
+   "naive_yoy": 0.63,
+   "first": "1H20",
+   "last": "2H26"
+  }
+ },
+ "forecasts": [
+  {
+   "fiscal_half": "1H27",
+   "half_end": "2026-12-31",
+   "services_method": "indicator model",
+   "services_point": 13614562,
+   "products_point": 9018409,
+   "composite_z": -0.3,
+   "model_only": {
+    "services_rev": {
+     "p10": 11949300,
+     "p50": 13749345,
+     "p90": 16847580
+    },
+    "products_rev": {
+     "p10": 8144089,
+     "p50": 9294852,
+     "p90": 11846188
+    },
+    "technology_rev": {
+     "p10": 22200,
+     "p50": 118654,
+     "p90": 938709
+    },
+    "group_rev": {
+     "p10": 21780340,
+     "p50": 23309778,
+     "p90": 26732353
+    }
+   },
+   "guidance": {
+    "low": 19000000.0,
+    "high": 20000000.0,
+    "scale_applied": 0.876,
+    "model_only_median_vs_guidance_mid_pct": 19.5,
+    "issued": "2026-11-26",
+    "source_url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03167587-2A1713318"
+   },
+   "forecast": {
+    "services_rev": {
+     "p10": 10303623,
+     "p50": 11215258,
+     "p90": 12719822
+    },
+    "products_rev": {
+     "p10": 6379179,
+     "p50": 7957473,
+     "p90": 8887870
+    },
+    "technology_rev": {
+     "p10": 22200,
+     "p50": 118654,
+     "p90": 938709
+    },
+    "group_rev": {
+     "p10": 18956069,
+     "p50": 19498998,
+     "p90": 20193273
+    },
+    "gross_profit": {
+     "p10": 8881742,
+     "p50": 9614601,
+     "p90": 10286687
+    },
+    "ebitda": {
+     "p10": 2319836,
+     "p50": 3218223,
+     "p90": 4064686
+    },
+    "pbt": {
+     "p10": 372543,
+     "p50": 1270930,
+     "p90": 2117393
+    },
+    "npat": {
+     "p10": 407955,
+     "p50": 1043306,
+     "p90": 1642147
+    }
+   },
+   "scheduled_technology": [],
+   "assumptions": {
+    "services_margin_pct_range": [
+     57.7,
+     58.3
+    ],
+    "products_margin_pct_range": [
+     27.5,
+     47.1
+    ],
+    "technology_recurring_margin_pct": 30.8,
+    "technology_cell_margin_pct": 73.0,
+    "operating_cost_run_rate": 7632180,
+    "operating_cost_variable_share": "drawn 0..1 (0 = fixed at run-rate, 1 = scales with revenue)",
+    "associate_profit_range": [
+     372659,
+     654756
+    ],
+    "depreciation_and_interest": 1947293,
+    "run_rates_from": [
+     "1H26",
+     "2H26"
+    ]
+   },
+   "draws_used": 9984
+  },
+  {
+   "fiscal_half": "2H27",
+   "half_end": "2027-06-30",
+   "services_method": "indicator model",
+   "services_point": 11946549,
+   "products_point": 7957473,
+   "composite_z": 0.12,
+   "model_only": {
+    "services_rev": {
+     "p10": 10497015,
+     "p50": 12081712,
+     "p90": 14797937
+    },
+    "products_rev": {
+     "p10": 7188596,
+     "p50": 8202815,
+     "p90": 10461332
+    },
+    "technology_rev": {
+     "p10": 118654,
+     "p50": 2518654,
+     "p90": 3338709
+    },
+    "group_rev": {
+     "p10": 19863609,
+     "p50": 22558003,
+     "p90": 25772558
+    }
+   },
+   "guidance": null,
+   "forecast": {
+    "services_rev": {
+     "p10": 10497015,
+     "p50": 12081712,
+     "p90": 14797937
+    },
+    "products_rev": {
+     "p10": 7188596,
+     "p50": 8202815,
+     "p90": 10461332
+    },
+    "technology_rev": {
+     "p10": 118654,
+     "p50": 2518654,
+     "p90": 3338709
+    },
+    "group_rev": {
+     "p10": 19863609,
+     "p50": 22558003,
+     "p90": 25772558
+    },
+    "gross_profit": {
+     "p10": 9851496,
+     "p50": 11667704,
+     "p90": 13483564
+    },
+    "ebitda": {
+     "p10": 3332588,
+     "p50": 4773666,
+     "p90": 6130185
+    },
+    "pbt": {
+     "p10": 1385295,
+     "p50": 2826373,
+     "p90": 4182892
+    },
+    "npat": {
+     "p10": 1119301,
+     "p50": 2133407,
+     "p90": 3082556
+    }
+   },
+   "scheduled_technology": [
+    {
+     "deal": "komatsu-cell-2",
+     "fiscal_half": "2H27",
+     "revenue_aud": 2400000,
+     "probability": 0.7,
+     "basis": "assumption",
+     "source_url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03148730-2A1704217",
+     "note": "Second Komatsu cell 'due for delivery in FY27' on 'comparable commercial terms' to the first ($2.4m). Value and the 70% chance it lands in 2H27 (not slipping to FY28) are OUR ASSUMPTIONS - edit as information arrives."
+    }
+   ],
+   "assumptions": {
+    "services_margin_pct_range": [
+     57.7,
+     58.3
+    ],
+    "products_margin_pct_range": [
+     27.5,
+     47.1
+    ],
+    "technology_recurring_margin_pct": 30.8,
+    "technology_cell_margin_pct": 73.0,
+    "operating_cost_run_rate": 7632180,
+    "operating_cost_variable_share": "drawn 0..1 (0 = fixed at run-rate, 1 = scales with revenue)",
+    "associate_profit_range": [
+     372659,
+     654756
+    ],
+    "depreciation_and_interest": 1947293,
+    "run_rates_from": [
+     "1H26",
+     "2H26"
+    ]
+   },
+   "draws_used": 20000
+  }
+ ],
+ "indicators": [
+  {
+   "fiscal_half": "1H27",
+   "name": "nsw_coal_value",
+   "label": "NSW coal export value",
+   "value": -11.9,
+   "z": -0.39
+  },
+  {
+   "fiscal_half": "2H27",
+   "name": "nsw_coal_value",
+   "label": "NSW coal export value",
+   "value": 19.9,
+   "z": 0.34
+  },
+  {
+   "fiscal_half": "1H27",
+   "name": "coal_price_aud",
+   "label": "Newcastle coal price (A$)",
+   "value": 1.5,
+   "z": -0.1
+  },
+  {
+   "fiscal_half": "2H27",
+   "name": "coal_price_aud",
+   "label": "Newcastle coal price (A$)",
+   "value": 19.5,
+   "z": 0.25
+  },
+  {
+   "fiscal_half": "1H27",
+   "name": "weir_orders",
+   "label": "Weir orders growth",
+   "value": 5.5,
+   "z": -0.13
+  },
+  {
+   "fiscal_half": "2H27",
+   "name": "weir_orders",
+   "label": "Weir orders growth",
+   "value": 8.0,
+   "z": 0.17
+  },
+  {
+   "fiscal_half": "1H27",
+   "name": "fitter_vacancies",
+   "label": "Fitter/machinist job ads",
+   "value": -5.9,
+   "z": -0.57
+  },
+  {
+   "fiscal_half": "2H27",
+   "name": "fitter_vacancies",
+   "label": "Fitter/machinist job ads",
+   "value": 1.1,
+   "z": -0.25
+  }
+ ],
+ "guidance_record": [
+  {
+   "issued": "2025-02-21",
+   "fiscal_half": "2H25",
+   "metric": "group_rev",
+   "basis": "range",
+   "note": "1H25 Appendix 4D outlook",
+   "low": 22200000.0,
+   "high": 25100000.0,
+   "actual": 23178349.0,
+   "outcome": "inside"
+  },
+  {
+   "issued": "2025-02-21",
+   "fiscal_half": "2H25",
+   "metric": "pbt",
+   "basis": "range",
+   "note": "1H25 Appendix 4D outlook",
+   "low": 2400000.0,
+   "high": 3100000.0,
+   "actual": 3685151.0,
+   "outcome": "above"
+  },
+  {
+   "issued": "2026-11-26",
+   "fiscal_half": "1H27",
+   "metric": "group_rev",
+   "basis": "range",
+   "note": "Trading update: 1H FY27 revenue $19.0m-$20.0m; revenue and earnings below pcp",
+   "low": 19000000.0,
+   "high": 20000000.0,
+   "actual": null,
+   "outcome": null
+  },
+  {
+   "issued": "2026-11-26",
+   "fiscal_half": "2H27",
+   "metric": "group_rev",
+   "basis": "statement",
+   "note": "Trading update: 2H FY27 expected 'in line with 2H FY26' (2H26 revenue shown). A statement, not a range - the forecast is NOT conditioned on it",
+   "low": 25161094.0,
+   "high": 25161094.0,
+   "actual": null,
+   "outcome": null
+  }
+ ],
+ "caveats": [
+  "Small sample: the track record is the halves shown, no more.",
+  "Products is forecast as 'same as last half' because no external indicator improved on that out of sample.",
+  "Earnings ranges come from mechanical margin and cost run-rates; edit data/manual/*.csv and config.yaml forecast.* to change them."
+ ]
+}

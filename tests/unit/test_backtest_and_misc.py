@@ -34,12 +34,23 @@ def test_half_end_parsing():
         half_end("2024Q1")
 
 
-def test_repo_ships_no_populated_manual_history():
-    """Integrity rule: the manual LBL history must stay empty in the repo."""
+def test_manual_history_is_built_from_cited_filings():
+    """Every figure in the manual history traces to a filing URL, and the
+    committed half table is exactly what the filings table derives."""
     from pathlib import Path
+
+    from lbl_tracker.analytics import history
+    filings = history.load_filings()
+    assert filings["source_url"].astype(str).str.startswith("http").all()
+    assert filings["value"].notna().all()
+    assert set(filings["precision"]) <= {"exact", "rounded_1k", "rounded_100k",
+                                         "rounded_100", "rounded_10k"}
+    assert history.integrity_report() == []
+    built = history.build_halves()
     path = Path(__file__).resolve().parents[2] / "data/manual/lbl_segment_history.csv"
-    df = pd.read_csv(path)
-    assert df.empty, "lbl_segment_history.csv must only be populated locally from filings"
+    stored = pd.read_csv(path)
+    assert stored["fiscal_half"].tolist() == built["fiscal_half"].tolist()
+    assert (stored["group_rev"] - built["group_rev"]).abs().max() < 1
 
 
 def test_rba_csv_parser_shape():

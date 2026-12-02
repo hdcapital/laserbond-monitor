@@ -32,6 +32,12 @@ def main(argv: list[str] | None = None) -> int:
                                       "(needs OPENAI_API_KEY; no-op without)")
     sub.add_parser("dashboard", help="build static dashboard -> /docs")
     sub.add_parser("backtest", help="run backtest against manual LBL history")
+    sub.add_parser("history", help="rebuild lbl_segment_history.csv from "
+                                   "data/manual/lbl_filings.csv (with cross-checks)")
+    sub.add_parser("verify-filings", help="re-download each cited LBL filing and "
+                                          "check every figure is in its text")
+    sub.add_parser("forecast", help="earnings forecast + walk-forward backtest "
+                                    "-> docs/data/forecast.json, docs/forecast.html")
     sub.add_parser("email", help="send the monthly email brief (SMTP secrets)")
     sub.add_parser("duckdb", help="rebuild the DuckDB views over parquet")
     sub.add_parser("status", help="print per-series freshness")
@@ -93,6 +99,33 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "backtest":
         from .analytics.backtest import run
         print(json.dumps(run(), indent=1, default=str))
+        return 0
+
+    if args.command == "history":
+        from .analytics.history import write_history
+        print(json.dumps(write_history(), indent=1))
+        return 0
+
+    if args.command == "verify-filings":
+        from .analytics.history import verify_filings
+        report = verify_filings()
+        print(json.dumps(report, indent=1, default=str))
+        return 1 if (report["missing"] or report["unreachable"]) else 0
+
+    if args.command == "forecast":
+        from .analytics.forecast import run as run_forecast
+        from .analytics.history import write_history
+        from .dashboard.forecast_page import build as build_page
+        write_history()
+        result = run_forecast(write=True)
+        page = build_page()
+        print(json.dumps({
+            "metrics": result["metrics"],
+            "forecasts": [{"fiscal_half": f["fiscal_half"],
+                           "group_rev": f["forecast"]["group_rev"],
+                           "pbt": f["forecast"]["pbt"], "npat": f["forecast"]["npat"]}
+                          for f in result["forecasts"]],
+            "page": page}, indent=1))
         return 0
 
     if args.command == "email":

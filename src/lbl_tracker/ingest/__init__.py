@@ -24,6 +24,7 @@ INGESTERS = [
     "jsa_ivi",
     "tungsten_news",
     "asx_announcements",
+    "lbl_disclosures",   # after asx_announcements: reads its event table
     "importgenius",
 ]
 

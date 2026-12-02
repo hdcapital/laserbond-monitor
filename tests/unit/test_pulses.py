@@ -144,3 +144,11 @@ def test_headline_is_no_data_when_latest_month_falls_below_threshold(env3, monke
     assert pulse["last_scored_month"] == months[-5].date().isoformat()
     # no input "contributes" to an unscored month
     assert all(a.get("contribution") is None for a in result["attribution"]["demo3"])
+
+
+def test_unfinished_month_is_not_scored(env):
+    """A daily series must not open the running month after a few prints."""
+    days = pd.date_range("2020-01-01", "2026-12-02", freq="D")
+    obs = _obs("syn.up", days, np.linspace(0.6, 0.7, len(days)))
+    frame, _ = env.compute_pulse("demo", obs, as_of="2026-12-03")
+    assert frame["month"].max() == pd.Timestamp("2026-11-30")
