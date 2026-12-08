@@ -3,7 +3,7 @@
   "services": {
    "title": "Services Pulse",
    "latest_month": "2026-11-30",
-   "latest_value": 13.3,
+   "latest_value": 17.3,
    "weight_available": 1.0,
    "last_scored_month": "2026-11-30",
    "history": [
@@ -2025,27 +2025,27 @@
     },
     {
      "month": "2026-06-30",
-     "value": 15.02
+     "value": 15.09
     },
     {
      "month": "2026-07-31",
-     "value": 6.65
+     "value": 6.76
     },
     {
      "month": "2026-08-31",
-     "value": 9.03
+     "value": 9.2
     },
     {
      "month": "2026-09-30",
-     "value": 14.49
+     "value": 14.54
     },
     {
      "month": "2026-10-31",
-     "value": 13.8
+     "value": 17.77
     },
     {
      "month": "2026-11-30",
-     "value": 13.3
+     "value": 17.27
     }
    ]
   },
@@ -5378,15 +5378,15 @@
     "series": "abs.merch_exp.nsw_coal_value",
     "label": "NSW coal export value",
     "weight": 0.2,
-    "score": -33.495074490657196,
-    "raw_score": -33.495074490657196,
-    "z": -0.8373768622664299,
-    "value": 2027167.0,
-    "stale_months": 2,
-    "as_of": "2026-09-30",
+    "score": -13.662962623749083,
+    "raw_score": -13.662962623749083,
+    "z": -0.3415740655937271,
+    "value": 2616154.0,
+    "stale_months": 1,
+    "as_of": "2026-10-31",
     "inverted": false,
     "weight_used": 0.2,
-    "contribution": -6.6990148981314395
+    "contribution": -2.732592524749817
    },
    {
     "series": "rba.commodity_index_aud",
@@ -5500,8 +5500,8 @@
     "weight": 0.2,
     "score": 100.0,
     "raw_score": 100.0,
-    "z": 2.7821074344093226,
-    "value": 32866.0,
+    "z": 2.784764986681574,
+    "value": 32874.0,
     "stale_months": 1,
     "as_of": "2026-10-31",
     "inverted": false,

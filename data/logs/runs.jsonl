@@ -1153,3 +1153,20 @@
 {"ts": "2026-12-08T02:28:49.227910+00:00", "source": "asx_announcements", "status": "ok", "rows": 20, "error": ""}
 {"ts": "2026-12-08T02:28:56.167461+00:00", "source": "lbl_disclosures", "status": "ok", "rows": 0, "error": ""}
 {"ts": "2026-12-08T02:29:06.413958+00:00", "source": "tungsten_news", "status": "ok", "rows": 4, "error": ""}
+{"ts": "2026-12-08T06:51:17.858157+00:00", "source": "qld_coal", "status": "ok", "rows": 374, "error": ""}
+{"ts": "2026-12-08T06:53:09.212736+00:00", "source": "pilbara_ports", "status": "ok", "rows": 165, "error": ""}
+{"ts": "2026-12-08T06:53:13.263343+00:00", "source": "abs_capex", "status": "ok", "rows": 469, "error": ""}
+{"ts": "2026-12-08T06:53:14.848555+00:00", "source": "abs_exploration", "status": "ok", "rows": 1323, "error": ""}
+{"ts": "2026-12-08T06:53:15.933039+00:00", "source": "nsw_coal_exports", "status": "ok", "rows": 376, "error": ""}
+{"ts": "2026-12-08T06:53:17.576302+00:00", "source": "oem_orders", "status": "ok", "rows": 0, "error": ""}
+{"ts": "2026-12-08T06:53:19.216420+00:00", "source": "rba", "status": "ok", "rows": 1725, "error": ""}
+{"ts": "2026-12-08T06:53:19.887826+00:00", "source": "aisi", "status": "ok", "rows": 4, "error": ""}
+{"ts": "2026-12-08T06:53:21.629845+00:00", "source": "fred_steel", "status": "ok", "rows": 15285, "error": ""}
+{"ts": "2026-12-08T06:53:38.016039+00:00", "source": "census_trade", "status": "ok", "rows": 1320, "error": ""}
+{"ts": "2026-12-08T06:53:38.193037+00:00", "source": "baker_hughes", "status": "error", "rows": 0, "error": "BLOCKED: rigcount.bakerhughes.com answers HTTP 403 Access Denied on all 3 pages - publisher edge refuses this client/network\nTraceback (most recent call last):\n  File \"/home/runner/work/laserbond-monitor/laserbond-monitor/src/lbl_tracker/ingest/__init__.py\", line 42, in run\n    stats = mod.ingest()\n            ^^^^^^^^^^^^\n  File \"/home/runner/work/laserbond-monitor/laserbond-monitor/src/lbl_tracker/ingest/baker_hughes.py\", line 294, in ingest\n    return write_observations(SOURCE, fetch())\n                                      ^^^^^^^\n  File \"/home/runner/work/laserbond-monitor/laserbond-monitor/src/lbl_tracker/ingest/baker_hughes.py\", line 268, in fetch\n    raise SourceBlockedError(detail, status=403)\nlbl_tracker.http.SourceBlockedError: BLOCKED: rigcount.bakerhughes.com answers HTTP 403 Access Denied on all 3 pages - publisher edge refuses this client/network\n"}
+{"ts": "2026-12-08T06:54:00.676271+00:00", "source": "cat_edgar", "status": "ok", "rows": 60, "error": ""}
+{"ts": "2026-12-08T06:54:10.825573+00:00", "source": "jsa_ivi", "status": "ok", "rows": 4712, "error": ""}
+{"ts": "2026-12-08T06:54:20.969717+00:00", "source": "tungsten_news", "status": "ok", "rows": 4, "error": ""}
+{"ts": "2026-12-08T06:54:22.779568+00:00", "source": "asx_announcements", "status": "ok", "rows": 20, "error": ""}
+{"ts": "2026-12-08T06:54:28.045834+00:00", "source": "lbl_disclosures", "status": "ok", "rows": 0, "error": ""}
+{"ts": "2026-12-08T06:54:28.046580+00:00", "source": "importgenius", "status": "ok", "rows": 0, "error": ""}

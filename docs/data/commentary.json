@@ -1,15 +1,15 @@
 {
  "services": {
-  "text": "Services Pulse tracks weighted z-scores of mining and commodity inputs against their own trailing five-year norms, scaled from -100 to +100. At 13.3 in November 2026, it is modestly above its five-year norm, easing from 13.8 a month earlier but up from 9.0 three months ago and -20.0 six months ago. QLD coal saleable tonnes is the largest positive contributor (+7.9), while NSW coal export value is the largest negative (-6.7).",
+  "text": "Services Pulse tracks weighted z-scores of its inputs against their own trailing five-year norms, scaled from -100 to +100. At +17.3 in November 2026, it is above its five-year norm, easing slightly from +17.8 a month earlier but up from +9.2 three months ago and -20.0 six months ago; QLD coal saleable tonnes is the largest positive contributor (+7.9), while NSW coal export value is the largest negative (-2.7).",
   "model": "gpt-5.6-terra",
-  "generated_at": "2026-12-01 09:33 UTC",
-  "facts_hash": "6344519d8cd7d716"
+  "generated_at": "2026-12-08 06:54 UTC",
+  "facts_hash": "de96384ddadc3a66"
  },
  "products": {
-  "text": "This composite tracks product-market conditions using weighted z-scores of its inputs against their own trailing five-year norms, scaled from -100 to +100. It reads 42.1 at 30 November 2026, above its five-year norm, with 80% of input weight available. The score has risen from 35.5 a month ago and 10.7 six months ago, led by US iron and steel mill new orders (+25.0) and international rig counts (+18.1), while inverted AUD/USD is the largest negative contributor (-3.7).",
+  "text": "This composite tracks weighted z-scores of selected inputs against their own trailing five-year norms, scaled from -100 to +100. At 42.1 in November 2026, it is above its five-year norm and has risen from 35.5 a month ago and 10.7 six months ago, led by US new orders for iron and steel mills (+25.0) and Baker Hughes international rig count (+18.1), while inverted AUD/USD is the largest negative contributor (-3.7). Both Baker Hughes rig-count inputs are blocked, so their values are the last retrieved rather than current.",
   "model": "gpt-5.6-terra",
-  "generated_at": "2026-12-02 23:05 UTC",
-  "facts_hash": "2e1ceb8945c82851"
+  "generated_at": "2026-12-08 06:54 UTC",
+  "facts_hash": "9ae741c4044dac90"
  },
  "margin": {
   "text": "Margin Pulse tracks weighted z-scores of vacancy tightness, AUD/USD and tungsten carbide import prices against their own trailing five-year norms, scaled from -100 to +100. At -18.4 in November 2026, it is below its five-year norm, but has improved from -29.7 a month ago and -39.0 six months ago. Fitter/welder vacancy tightness is the largest positive contributor (+7.2), while tungsten carbide import prices are the largest negative contributor (-18.8).",
