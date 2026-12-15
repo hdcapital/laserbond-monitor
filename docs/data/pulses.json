@@ -3,7 +3,7 @@
   "services": {
    "title": "Services Pulse",
    "latest_month": "2026-11-30",
-   "latest_value": 17.3,
+   "latest_value": 12.2,
    "weight_available": 1.0,
    "last_scored_month": "2026-11-30",
    "history": [
@@ -2045,7 +2045,7 @@
     },
     {
      "month": "2026-11-30",
-     "value": 17.27
+     "value": 12.16
     }
    ]
   },
@@ -4461,7 +4461,7 @@
   "margin": {
    "title": "Margin Pulse",
    "latest_month": "2026-11-30",
-   "latest_value": -18.4,
+   "latest_value": 8.8,
    "weight_available": 1.0,
    "last_scored_month": "2026-11-30",
    "history": [
@@ -5363,11 +5363,11 @@
     },
     {
      "month": "2026-10-31",
-     "value": -29.68
+     "value": -2.45
     },
     {
      "month": "2026-11-30",
-     "value": -18.44
+     "value": 8.79
     }
    ]
   }
@@ -5448,15 +5448,15 @@
     "series": "pilbara.iron_ore_throughput_mt",
     "label": "Pilbara Ports iron ore",
     "weight": 0.1,
-    "score": 10.731001121922496,
-    "raw_score": 10.731001121922496,
-    "z": 0.2682750280480624,
-    "value": 48.0,
-    "stale_months": 1,
-    "as_of": "2026-10-31",
+    "score": -40.32284587503579,
+    "raw_score": -40.32284587503579,
+    "z": -1.0080711468758947,
+    "value": 42.6,
+    "stale_months": 0,
+    "as_of": "2026-11-30",
     "inverted": false,
     "weight_used": 0.1,
-    "contribution": 1.0731001121922497
+    "contribution": -4.032284587503579
    },
    {
     "series": "abs.exploration.metres_drilled_total",
@@ -5590,15 +5590,15 @@
     "series": "census.tungsten_carbide.unit_value_usd",
     "label": "Tungsten carbide import price (US$/kg)",
     "weight": 0.2,
-    "score": -93.85093181609575,
-    "raw_score": 93.85093181609575,
-    "z": 2.3462732954023937,
-    "value": 67.40811868021795,
-    "stale_months": 2,
-    "as_of": "2026-09-30",
+    "score": 42.29583680560538,
+    "raw_score": -42.29583680560538,
+    "z": -1.0573959201401346,
+    "value": 39.949223148279515,
+    "stale_months": 1,
+    "as_of": "2026-10-31",
     "inverted": true,
     "weight_used": 0.2,
-    "contribution": -18.77018636321915
+    "contribution": 8.459167361121077
    }
   ]
  },
