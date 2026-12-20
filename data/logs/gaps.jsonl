@@ -644,3 +644,12 @@
 {"ts": "2026-12-20T12:36:55.844724+00:00", "source": "lbl_disclosures", "series_id": "2924-03123430-2A1690671", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
 {"ts": "2026-12-20T12:36:56.136852+00:00", "source": "lbl_disclosures", "series_id": "2924-03123422-2A1690661", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
 {"ts": "2026-12-20T12:36:57.180471+00:00", "source": "lbl_disclosures", "series_id": "2924-03123383-2A1690639", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-20T18:36:38.774767+00:00", "source": "lbl_disclosures", "series_id": "2924-03167587-2A1713318", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-20T18:36:39.517575+00:00", "source": "lbl_disclosures", "series_id": "2924-03152519-2A1705912", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-20T18:36:39.833664+00:00", "source": "lbl_disclosures", "series_id": "2924-03152438-2A1705871", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-20T18:36:40.223293+00:00", "source": "lbl_disclosures", "series_id": "2924-03151433-2A1705449", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-20T18:36:40.516076+00:00", "source": "lbl_disclosures", "series_id": "2924-03148730-2A1704217", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-20T18:36:41.466735+00:00", "source": "lbl_disclosures", "series_id": "2924-03123571-2A1690739", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-20T18:36:42.729716+00:00", "source": "lbl_disclosures", "series_id": "2924-03123430-2A1690671", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-20T18:36:42.999178+00:00", "source": "lbl_disclosures", "series_id": "2924-03123422-2A1690661", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
+{"ts": "2026-12-20T18:36:44.433573+00:00", "source": "lbl_disclosures", "series_id": "2924-03123383-2A1690639", "detail": "extraction failed: cryptography>=3.1 is required for AES algorithm"}
