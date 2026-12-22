@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 00:48 UTC",
+ "generated_at": "2026-12-22 02:24 UTC",
  "history": [
   {
    "fiscal_half": "1H16",
@@ -820,7 +820,7 @@
    "half_end": "2027-06-30",
    "sensitivities": {
     "products_margin_5pts_pbt": 410141,
-    "revenue_1m_pbt": 352818
+    "revenue_1m_pbt": 352824
    },
    "same_half_last_year": {
     "group_rev": 25161094.0,
@@ -833,14 +833,14 @@
     "fiscal_half": "2H26"
    },
    "services_method": "indicator model",
-   "services_point": 11954287,
+   "services_point": 11956266,
    "products_point": 7957473,
    "composite_z": 0.14,
    "model_only": {
     "services_rev": {
-     "p10": 10503814,
-     "p50": 12089538,
-     "p90": 14807522
+     "p10": 10505553,
+     "p50": 12091540,
+     "p90": 14809974
     },
     "products_rev": {
      "p10": 7188596,
@@ -853,17 +853,17 @@
      "p90": 3338709
     },
     "group_rev": {
-     "p10": 19871037,
-     "p50": 22565245,
-     "p90": 25781346
+     "p10": 19872939,
+     "p50": 22567282,
+     "p90": 25783806
     }
    },
    "guidance": null,
    "forecast": {
     "services_rev": {
-     "p10": 10503814,
-     "p50": 12089538,
-     "p90": 14807522
+     "p10": 10505553,
+     "p50": 12091540,
+     "p90": 14809974
     },
     "products_rev": {
      "p10": 7188596,
@@ -876,29 +876,29 @@
      "p90": 3338709
     },
     "group_rev": {
-     "p10": 19871037,
-     "p50": 22565245,
-     "p90": 25781346
+     "p10": 19872939,
+     "p50": 22567282,
+     "p90": 25783806
     },
     "gross_profit": {
-     "p10": 9855946,
-     "p50": 11672004,
-     "p90": 13489000
+     "p10": 9857064,
+     "p50": 11673275,
+     "p90": 13490405
     },
     "ebitda": {
-     "p10": 3335550,
-     "p50": 4776657,
-     "p90": 6133872
+     "p10": 3336343,
+     "p50": 4777504,
+     "p90": 6134972
     },
     "pbt": {
-     "p10": 1388257,
-     "p50": 2829364,
-     "p90": 4186579
+     "p10": 1389050,
+     "p50": 2830211,
+     "p90": 4187679
     },
     "npat": {
-     "p10": 1121640,
-     "p50": 2136027,
-     "p90": 3085133
+     "p10": 1122071,
+     "p50": 2136749,
+     "p90": 3085734
     }
    },
    "scheduled_technology": [
@@ -964,8 +964,8 @@
    "fiscal_half": "2H27",
    "name": "coal_price_aud",
    "label": "Newcastle coal price (A$)",
-   "value": 19.5,
-   "z": 0.25
+   "value": 21.4,
+   "z": 0.29
   },
   {
    "fiscal_half": "1H27",
@@ -992,8 +992,8 @@
    "fiscal_half": "2H27",
    "name": "fitter_vacancies",
    "label": "Fitter/machinist job ads",
-   "value": 1.1,
-   "z": -0.25
+   "value": 0.5,
+   "z": -0.28
   }
  ],
  "guidance_record": [

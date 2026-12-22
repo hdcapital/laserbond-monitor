@@ -1,21 +1,21 @@
 {
  "services": {
-  "text": "LaserBond\u2019s Services Pulse tracks weighted z-scores of selected inputs against their own trailing five-year norms, scaled from -100 to +100. The latest reading of +12.2 is above its five-year norm, down from +17.8 a month earlier but up from +9.2 three months ago; QLD coal saleable tonnes is the largest positive contributor (+7.9), while Pilbara Ports iron ore is the largest negative contributor (-4.0).",
+  "text": "Services Pulse tracks weighted z-scores of its inputs against their own trailing five-year norms, scaled from -100 to +100. At 12.8 in November 2026, it is above its five-year norm, though it eased from 18.7 a month earlier; QLD coal saleable tonnes is the biggest positive contributor (+7.9), while Pilbara Ports iron ore is the largest negative (-4.0).",
   "model": "gpt-5.6-terra",
-  "generated_at": "2026-12-15 15:07 UTC",
-  "facts_hash": "cd7b23239d556a5f"
+  "generated_at": "2026-12-22 02:24 UTC",
+  "facts_hash": "cb85741f6aba13bc"
  },
  "products": {
-  "text": "This composite tracks weighted z-scores of its inputs against their own trailing five-year norms, scaled from -100 to +100. At 42.1 in November 2026, it is above its five-year norm and has risen from 35.5 a month ago and 10.7 six months ago; US new orders, iron & steel mills is the largest positive contributor (+25.0), while inverted AUD/USD is the largest negative (-3.7). Baker Hughes North American and international rig-count values are last retrieved rather than current because their sources are blocked.",
+  "text": "Products Pulse tracks weighted z-scores of its listed inputs against their own trailing five-year norms, scaled from -100 to +100. At 42.1 in November 2026, it is above its five-year norm and has risen from 10.7 six months earlier, led by US new orders for iron and steel mills (+25.0), while inverted AUD/USD is the largest negative contributor (-3.7). Baker Hughes North American and international rig-count values are blocked-source last retrieved values, not current.",
   "model": "gpt-5.6-terra",
-  "generated_at": "2026-12-15 15:07 UTC",
-  "facts_hash": "b0ef1339bebef504"
+  "generated_at": "2026-12-22 02:24 UTC",
+  "facts_hash": "0878e56e7fb66767"
  },
  "margin": {
-  "text": "Margin Pulse tracks weighted z-scores of fitter/welder vacancy tightness, AUD/USD and tungsten carbide import prices against their own trailing 5-year norms, scaled from -100 to +100. The latest reading is +8.8, slightly above its 5-year norm, up from -2.5 a month ago and -31.6 three months ago; tungsten carbide import prices are the biggest positive contributor (+8.5), while AUD/USD is the biggest negative (-6.8).",
+  "text": "Margin Pulse tracks weighted z-scores of labour tightness, AUD/USD and tungsten carbide prices against their own trailing five-year norms, scaled from -100 to +100. The latest reading was +14.5 at 30 November 2026, above its five-year norm, after rising from -2.5 a month earlier and -31.6 three months earlier. Fitter/welder vacancy tightness was the largest positive contributor (+12.9), while AUD/USD was the largest negative contributor (-6.8).",
   "model": "gpt-5.6-terra",
-  "generated_at": "2026-12-15 15:07 UTC",
-  "facts_hash": "abfd6fbb2d56905f"
+  "generated_at": "2026-12-22 02:24 UTC",
+  "facts_hash": "1aac1f1891b33976"
  },
  "technology": {
   "text": "The pipeline holds one lead, one agreement, one cell ordered and one commissioned cell, with no trials or recurring items; stated contracted value is A$2.4 million, all unrecognised. Over the past six months, each of those four stages increased by one, including Komatsu\u2019s first cell becoming operational and a second Komatsu licensing agreement and cell order.",

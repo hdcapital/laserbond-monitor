@@ -1286,3 +1286,20 @@
 {"ts": "2026-12-22T00:45:10.783175+00:00", "source": "asx_announcements", "status": "ok", "rows": 20, "error": ""}
 {"ts": "2026-12-22T00:45:15.171027+00:00", "source": "lbl_disclosures", "status": "ok", "rows": 0, "error": ""}
 {"ts": "2026-12-22T00:48:42.457280+00:00", "source": "tungsten_news", "status": "error", "rows": 0, "error": "tungsten: RSS returned no items for any keyword (failed: ['tungsten export control', 'ammonium paratungstate', 'China tungsten'])\nTraceback (most recent call last):\n  File \"/home/runner/work/laserbond-monitor/laserbond-monitor/src/lbl_tracker/ingest/__init__.py\", line 42, in run\n    stats = mod.ingest()\n            ^^^^^^^^^^^^\n  File \"/home/runner/work/laserbond-monitor/laserbond-monitor/src/lbl_tracker/ingest/tungsten_news.py\", line 119, in ingest\n    flags = fetch_flags()\n            ^^^^^^^^^^^^^\n  File \"/home/runner/work/laserbond-monitor/laserbond-monitor/src/lbl_tracker/ingest/tungsten_news.py\", line 78, in fetch_flags\n    raise RuntimeError(f\"tungsten: RSS returned no items for any keyword \"\nRuntimeError: tungsten: RSS returned no items for any keyword (failed: ['tungsten export control', 'ammonium paratungstate', 'China tungsten'])\n"}
+{"ts": "2026-12-22T02:19:20.228517+00:00", "source": "qld_coal", "status": "ok", "rows": 374, "error": ""}
+{"ts": "2026-12-22T02:21:18.586262+00:00", "source": "pilbara_ports", "status": "ok", "rows": 167, "error": ""}
+{"ts": "2026-12-22T02:21:22.910474+00:00", "source": "abs_capex", "status": "ok", "rows": 469, "error": ""}
+{"ts": "2026-12-22T02:21:24.632081+00:00", "source": "abs_exploration", "status": "ok", "rows": 1323, "error": ""}
+{"ts": "2026-12-22T02:21:25.817138+00:00", "source": "nsw_coal_exports", "status": "ok", "rows": 376, "error": ""}
+{"ts": "2026-12-22T02:21:27.269933+00:00", "source": "oem_orders", "status": "ok", "rows": 0, "error": ""}
+{"ts": "2026-12-22T02:21:28.493766+00:00", "source": "rba", "status": "ok", "rows": 1735, "error": ""}
+{"ts": "2026-12-22T02:21:29.000029+00:00", "source": "aisi", "status": "ok", "rows": 4, "error": ""}
+{"ts": "2026-12-22T02:21:31.155982+00:00", "source": "fred_steel", "status": "ok", "rows": 15308, "error": ""}
+{"ts": "2026-12-22T02:21:44.998821+00:00", "source": "census_trade", "status": "ok", "rows": 1328, "error": ""}
+{"ts": "2026-12-22T02:21:45.282742+00:00", "source": "baker_hughes", "status": "error", "rows": 0, "error": "BLOCKED: rigcount.bakerhughes.com answers HTTP 403 Access Denied on all 3 pages - publisher edge refuses this client/network\nTraceback (most recent call last):\n  File \"/home/runner/work/laserbond-monitor/laserbond-monitor/src/lbl_tracker/ingest/__init__.py\", line 42, in run\n    stats = mod.ingest()\n            ^^^^^^^^^^^^\n  File \"/home/runner/work/laserbond-monitor/laserbond-monitor/src/lbl_tracker/ingest/baker_hughes.py\", line 294, in ingest\n    return write_observations(SOURCE, fetch())\n                                      ^^^^^^^\n  File \"/home/runner/work/laserbond-monitor/laserbond-monitor/src/lbl_tracker/ingest/baker_hughes.py\", line 268, in fetch\n    raise SourceBlockedError(detail, status=403)\nlbl_tracker.http.SourceBlockedError: BLOCKED: rigcount.bakerhughes.com answers HTTP 403 Access Denied on all 3 pages - publisher edge refuses this client/network\n"}
+{"ts": "2026-12-22T02:22:17.984392+00:00", "source": "cat_edgar", "status": "ok", "rows": 60, "error": ""}
+{"ts": "2026-12-22T02:24:15.619426+00:00", "source": "jsa_ivi", "status": "ok", "rows": 4731, "error": ""}
+{"ts": "2026-12-22T02:24:25.704389+00:00", "source": "tungsten_news", "status": "ok", "rows": 4, "error": ""}
+{"ts": "2026-12-22T02:24:27.521370+00:00", "source": "asx_announcements", "status": "ok", "rows": 20, "error": ""}
+{"ts": "2026-12-22T02:24:33.168139+00:00", "source": "lbl_disclosures", "status": "ok", "rows": 0, "error": ""}
+{"ts": "2026-12-22T02:24:33.168789+00:00", "source": "importgenius", "status": "ok", "rows": 0, "error": ""}

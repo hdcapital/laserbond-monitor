@@ -3,7 +3,7 @@
   "services": {
    "title": "Services Pulse",
    "latest_month": "2026-11-30",
-   "latest_value": 12.2,
+   "latest_value": 12.8,
    "weight_available": 1.0,
    "last_scored_month": "2026-11-30",
    "history": [
@@ -2025,27 +2025,27 @@
     },
     {
      "month": "2026-06-30",
-     "value": 15.09
+     "value": 15.03
     },
     {
      "month": "2026-07-31",
-     "value": 6.76
+     "value": 6.82
     },
     {
      "month": "2026-08-31",
-     "value": 9.2
+     "value": 9.27
     },
     {
      "month": "2026-09-30",
-     "value": 14.54
+     "value": 15.42
     },
     {
      "month": "2026-10-31",
-     "value": 17.77
+     "value": 18.7
     },
     {
      "month": "2026-11-30",
-     "value": 12.16
+     "value": 12.76
     }
    ]
   },
@@ -4461,7 +4461,7 @@
   "margin": {
    "title": "Margin Pulse",
    "latest_month": "2026-11-30",
-   "latest_value": 8.8,
+   "latest_value": 14.5,
    "weight_available": 1.0,
    "last_scored_month": "2026-11-30",
    "history": [
@@ -5367,7 +5367,7 @@
     },
     {
      "month": "2026-11-30",
-     "value": 8.79
+     "value": 14.51
     }
    ]
   }
@@ -5392,15 +5392,15 @@
     "series": "rba.commodity_index_aud",
     "label": "RBA commodity price index",
     "weight": 0.2,
-    "score": -11.344780130156936,
-    "raw_score": -11.344780130156936,
-    "z": -0.2836195032539234,
-    "value": 107.3,
+    "score": -8.344554256982159,
+    "raw_score": -8.344554256982159,
+    "z": -0.208613856424554,
+    "value": 108.3,
     "stale_months": 0,
     "as_of": "2026-11-30",
     "inverted": false,
     "weight_used": 0.2,
-    "contribution": -2.2689560260313875
+    "contribution": -1.668910851396432
    },
    {
     "series": "abs.capex.mining_expected_yoy_pct",
@@ -5562,15 +5562,15 @@
     "series": "jsa.ivi_trades_tightness",
     "label": "Fitter/welder vacancy tightness",
     "weight": 0.45,
-    "score": 15.900795453873076,
-    "raw_score": -15.900795453873076,
-    "z": -0.3975198863468269,
-    "value": 4676.3333299999995,
-    "stale_months": 1,
-    "as_of": "2026-10-31",
+    "score": 28.632911562763336,
+    "raw_score": -28.632911562763336,
+    "z": -0.7158227890690834,
+    "value": 4458.0,
+    "stale_months": 0,
+    "as_of": "2026-11-30",
     "inverted": true,
     "weight_used": 0.45,
-    "contribution": 7.155357954242884
+    "contribution": 12.884810203243502
    },
    {
     "series": "rba.audusd",
