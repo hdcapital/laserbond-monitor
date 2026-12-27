@@ -1360,3 +1360,6 @@
 {"ts": "2026-12-26T18:35:59.018776+00:00", "source": "asx_announcements", "status": "ok", "rows": 20, "error": ""}
 {"ts": "2026-12-26T18:36:04.465931+00:00", "source": "lbl_disclosures", "status": "ok", "rows": 0, "error": ""}
 {"ts": "2026-12-26T18:36:14.683458+00:00", "source": "tungsten_news", "status": "ok", "rows": 4, "error": ""}
+{"ts": "2026-12-27T00:48:07.454097+00:00", "source": "asx_announcements", "status": "ok", "rows": 20, "error": ""}
+{"ts": "2026-12-27T00:48:11.904946+00:00", "source": "lbl_disclosures", "status": "ok", "rows": 0, "error": ""}
+{"ts": "2026-12-27T00:48:21.909487+00:00", "source": "tungsten_news", "status": "ok", "rows": 4, "error": ""}
