@@ -13,6 +13,9 @@ dependencies = [
     "pyxlsb>=1.0",
     "curl_cffi>=0.7",
     "pypdf>=4.0",
+    # ASX announcement PDFs are AES-encrypted (print/copy permissions);
+    # pypdf cannot read their text without this
+    "cryptography>=3.1",
     "beautifulsoup4>=4.12",
     "lxml>=5.0",
     # pandas.read_html falls back to bs4+html5lib when lxml rejects a page;
