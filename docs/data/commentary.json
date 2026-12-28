@@ -6,10 +6,10 @@
   "facts_hash": "cb85741f6aba13bc"
  },
  "products": {
-  "text": "Products Pulse tracks weighted z-scores of its listed inputs against their own trailing five-year norms, scaled from -100 to +100. At 42.1 in November 2026, it is above its five-year norm and has risen from 10.7 six months earlier, led by US new orders for iron and steel mills (+25.0), while inverted AUD/USD is the largest negative contributor (-3.7). Baker Hughes North American and international rig-count values are blocked-source last retrieved values, not current.",
+  "text": "Products Pulse tracks weighted z-scores of its listed inputs against their own trailing five-year norms, scaled from -100 to +100. The November 2026 reading of 42.1 is above its five-year norm and has risen from 10.7 six months earlier, led by US new orders, iron & steel mills (+25.0) and offset most by inverted AUD/USD (-3.7). Baker Hughes North American and international rig-count values are blocked-source last retrieved values, not current.",
   "model": "gpt-5.6-terra",
-  "generated_at": "2026-12-22 02:24 UTC",
-  "facts_hash": "0878e56e7fb66767"
+  "generated_at": "2026-12-28 20:42 UTC",
+  "facts_hash": "362aaa3b2359bf30"
  },
  "margin": {
   "text": "Margin Pulse tracks weighted z-scores of labour tightness, AUD/USD and tungsten carbide prices against their own trailing five-year norms, scaled from -100 to +100. The latest reading was +14.5 at 30 November 2026, above its five-year norm, after rising from -2.5 a month earlier and -31.6 three months earlier. Fitter/welder vacancy tightness was the largest positive contributor (+12.9), while AUD/USD was the largest negative contributor (-6.8).",
