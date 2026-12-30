@@ -14,6 +14,7 @@ Stored:
 from __future__ import annotations
 
 import logging
+import time
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from urllib.parse import quote
@@ -28,6 +29,8 @@ from ..store import (now_utc, purge_observations, read_events, stable_id, write_
 log = logging.getLogger("lbl_tracker.tungsten")
 
 SOURCE = "tungsten_news"
+# Google News sometimes 503s every query from a runner for a few minutes.
+RETRY_WAIT_SECONDS = 180
 RSS_URL = "https://news.google.com/rss/search?q={query}&hl=en-AU&gl=AU&ceid=AU:en"
 
 
@@ -37,14 +40,27 @@ def fetch_flags() -> pd.DataFrame:
     if not keywords:
         raise RuntimeError("tungsten: no keywords configured")
     retrieved = now_utc()
-    rows = []
-    failures = []
+    rows, failures = _fetch_keywords(session, keywords, retrieved)
+    if failures and not rows:
+        log.warning("tungsten: every keyword failed; trying once more in %ds",
+                    RETRY_WAIT_SECONDS)
+        time.sleep(RETRY_WAIT_SECONDS)
+        rows, failures = _fetch_keywords(session, failures, retrieved)
+    if not rows:
+        raise RuntimeError(f"tungsten: RSS returned no items for any keyword "
+                           f"(failed: {failures})")
+    return pd.DataFrame(rows).drop_duplicates("id")
+
+
+def _fetch_keywords(session, keywords, retrieved) -> tuple[list[dict], list[str]]:
+    """(headline rows, keywords whose fetch failed)."""
+    rows: list[dict] = []
+    failures: list[str] = []
     for keyword in keywords:
         url = RSS_URL.format(query=quote(f'"{keyword}"'))
         # Google News 503s bursts from datacenter IPs; pace the queries and
         # tolerate a keyword failing this run (events are deduped, so the
         # next run catches up - nothing is lost or invented).
-        import time
         time.sleep(3)
         try:
             root = ET.fromstring(get(url, session=session).content)
@@ -74,10 +90,7 @@ def fetch_flags() -> pd.DataFrame:
                 "keyword": keyword,
                 "retrieved_at": retrieved,
             })
-    if not rows:
-        raise RuntimeError(f"tungsten: RSS returned no items for any keyword "
-                           f"(failed: {failures})")
-    return pd.DataFrame(rows).drop_duplicates("id")
+    return rows, failures
 
 
 SERIES_ID = "tungsten.flag_count"

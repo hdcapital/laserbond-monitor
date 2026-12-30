@@ -21,15 +21,17 @@ DATA_JSON = "application/vnd.sdmx.data+json"
 
 @lru_cache(maxsize=1)
 def resolve_base() -> str:
-    last = None
+    # Report every host's error: the old host never resolves, so showing only
+    # the last one hid the real cause (e.g. an ABS maintenance page).
+    errors = []
     for base in BASES:
         try:
             session = make_session(extra_headers={"Accept": STRUCTURE_JSON})
             get(f"{base}/rest/dataflow/ABS?detail=allstubs", session=session, timeout=90)
             return base
         except Exception as exc:  # noqa: BLE001
-            last = exc
-    raise RuntimeError(f"no ABS API base reachable: {last}")
+            errors.append(f"{base}: {exc}")
+    raise RuntimeError(f"no ABS API base reachable: {'; '.join(errors)}")
 
 
 @lru_cache(maxsize=1)
