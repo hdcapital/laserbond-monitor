@@ -2,10 +2,10 @@
  "pulses": {
   "services": {
    "title": "Services Pulse",
-   "latest_month": "2026-11-30",
-   "latest_value": 12.8,
+   "latest_month": "2026-12-31",
+   "latest_value": 13.8,
    "weight_available": 1.0,
-   "last_scored_month": "2026-11-30",
+   "last_scored_month": "2026-12-31",
    "history": [
     {
      "month": "1984-06-30",
@@ -2046,15 +2046,19 @@
     {
      "month": "2026-11-30",
      "value": 12.76
+    },
+    {
+     "month": "2026-12-31",
+     "value": 13.75
     }
    ]
   },
   "products": {
    "title": "Products Pulse (context only)",
-   "latest_month": "2026-11-30",
-   "latest_value": 42.1,
+   "latest_month": "2026-12-31",
+   "latest_value": 50.0,
    "weight_available": 0.8,
-   "last_scored_month": "2026-11-30",
+   "last_scored_month": "2026-12-31",
    "history": [
     {
      "month": "1976-12-31",
@@ -4455,15 +4459,19 @@
     {
      "month": "2026-11-30",
      "value": 42.13
+    },
+    {
+     "month": "2026-12-31",
+     "value": 49.97
     }
    ]
   },
   "margin": {
    "title": "Margin Pulse",
-   "latest_month": "2026-11-30",
-   "latest_value": 14.5,
+   "latest_month": "2026-12-31",
+   "latest_value": 29.1,
    "weight_available": 1.0,
-   "last_scored_month": "2026-11-30",
+   "last_scored_month": "2026-12-31",
    "history": [
     {
      "month": "2008-02-29",
@@ -5368,6 +5376,10 @@
     {
      "month": "2026-11-30",
      "value": 14.51
+    },
+    {
+     "month": "2026-12-31",
+     "value": 29.15
     }
    ]
   }
@@ -5382,7 +5394,7 @@
     "raw_score": -13.662962623749083,
     "z": -0.3415740655937271,
     "value": 2616154.0,
-    "stale_months": 1,
+    "stale_months": 2,
     "as_of": "2026-10-31",
     "inverted": false,
     "weight_used": 0.2,
@@ -5392,15 +5404,15 @@
     "series": "rba.commodity_index_aud",
     "label": "RBA commodity price index",
     "weight": 0.2,
-    "score": -8.344554256982159,
-    "raw_score": -8.344554256982159,
-    "z": -0.208613856424554,
-    "value": 108.3,
+    "score": -3.3993843595486983,
+    "raw_score": -3.3993843595486983,
+    "z": -0.08498460898871746,
+    "value": 109.9,
     "stale_months": 0,
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-31",
     "inverted": false,
     "weight_used": 0.2,
-    "contribution": -1.668910851396432
+    "contribution": -0.6798768719097397
    },
    {
     "series": "abs.capex.mining_expected_yoy_pct",
@@ -5410,7 +5422,7 @@
     "raw_score": 26.398797740425533,
     "z": 0.6599699435106383,
     "value": 14.294772439058768,
-    "stale_months": 2,
+    "stale_months": 3,
     "as_of": "2026-09-30",
     "inverted": false,
     "weight_used": 0.2,
@@ -5424,7 +5436,7 @@
     "raw_score": 52.52349926821189,
     "z": 1.3130874817052973,
     "value": 60753901.0,
-    "stale_months": 2,
+    "stale_months": 3,
     "as_of": "2026-09-30",
     "inverted": false,
     "weight_used": 0.15,
@@ -5438,7 +5450,7 @@
     "raw_score": 56.67443083755017,
     "z": 1.4168607709387542,
     "value": 13950.0,
-    "stale_months": 2,
+    "stale_months": 3,
     "as_of": "2026-09-30",
     "inverted": false,
     "weight_used": 0.1,
@@ -5452,7 +5464,7 @@
     "raw_score": -40.32284587503579,
     "z": -1.0080711468758947,
     "value": 42.6,
-    "stale_months": 0,
+    "stale_months": 1,
     "as_of": "2026-11-30",
     "inverted": false,
     "weight_used": 0.1,
@@ -5466,7 +5478,7 @@
     "raw_score": 47.39951576123952,
     "z": 1.184987894030988,
     "value": 3086.7,
-    "stale_months": 2,
+    "stale_months": 3,
     "as_of": "2026-09-30",
     "inverted": false,
     "weight_used": 0.05,
@@ -5482,7 +5494,7 @@
     "raw_score": 6.928465180980947,
     "z": 0.17321162952452368,
     "value": 8.0,
-    "stale_months": 2,
+    "stale_months": 3,
     "as_of": "2026-09-30",
     "inverted": false,
     "weight_used": 0.18749999999999997,
@@ -5502,7 +5514,7 @@
     "raw_score": 100.0,
     "z": 2.5566156047050916,
     "value": 32810.0,
-    "stale_months": 0,
+    "stale_months": 1,
     "as_of": "2026-11-30",
     "inverted": false,
     "weight_used": 0.25,
@@ -5522,7 +5534,7 @@
     "raw_score": 11.402639130214506,
     "z": 0.2850659782553627,
     "value": 833.75,
-    "stale_months": 0,
+    "stale_months": 1,
     "as_of": "2026-11-30",
     "inverted": false,
     "weight_used": 0.125,
@@ -5536,7 +5548,7 @@
     "raw_score": 72.26812482239973,
     "z": 1.806703120559993,
     "value": 1111.0,
-    "stale_months": 1,
+    "stale_months": 2,
     "as_of": "2026-10-31",
     "inverted": false,
     "weight_used": 0.25,
@@ -5546,15 +5558,15 @@
     "series": "rba.audusd",
     "label": "AUD/USD (inverted)",
     "weight": 0.15,
-    "score": -19.51260164027181,
-    "raw_score": 19.51260164027181,
-    "z": 0.48781504100679524,
-    "value": 0.6790333333333334,
+    "score": 22.294137514830744,
+    "raw_score": -22.294137514830744,
+    "z": -0.5573534378707686,
+    "value": 0.65295,
     "stale_months": 0,
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-31",
     "inverted": true,
     "weight_used": 0.18749999999999997,
-    "contribution": -3.658612807550964
+    "contribution": 4.180150784030764
    }
   ],
   "margin": [
@@ -5566,7 +5578,7 @@
     "raw_score": -28.632911562763336,
     "z": -0.7158227890690834,
     "value": 4458.0,
-    "stale_months": 0,
+    "stale_months": 1,
     "as_of": "2026-11-30",
     "inverted": true,
     "weight_used": 0.45,
@@ -5576,15 +5588,15 @@
     "series": "rba.audusd",
     "label": "AUD/USD",
     "weight": 0.35,
-    "score": -19.51260164027181,
-    "raw_score": 19.51260164027181,
-    "z": 0.48781504100679524,
-    "value": 0.6790333333333334,
+    "score": 22.294137514830744,
+    "raw_score": -22.294137514830744,
+    "z": -0.5573534378707686,
+    "value": 0.65295,
     "stale_months": 0,
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-31",
     "inverted": true,
     "weight_used": 0.35,
-    "contribution": -6.829410574095133
+    "contribution": 7.80294813019076
    },
    {
     "series": "census.tungsten_carbide.unit_value_usd",
@@ -5594,7 +5606,7 @@
     "raw_score": -42.29583680560538,
     "z": -1.0573959201401346,
     "value": 39.949223148279515,
-    "stale_months": 1,
+    "stale_months": 2,
     "as_of": "2026-10-31",
     "inverted": true,
     "weight_used": 0.2,
